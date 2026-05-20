@@ -1,0 +1,1501 @@
+transaction_id,branch,product_category,payment_method,customer_type,cashier_name,transaction_status,quantity,unit_price,total_amount,purchase_date,delivery_date
+TXN-00001,Batangas,Meat,Debit Card,Member,Anna,Paid,6,692,9091,2025-04-12,2025-02-11
+TXN-00002,Baguio,Snacks,Debit Card,Regular,Anna,Pending,18,116,11672,2025-12-23,2025-07-11
+TXN-00003,Davao,Meat,Cash,Regular,Mark,Paid,5,854,10398,2025-10-27,2025-03-21
+TXN-00004,Baguio,Frozen Goods,Debit Card,Member,Kevin,Paid,6,516,7336,2025-10-14,2025-07-25
+TXN-00005,Baguio,Beverages,Credit Card,Member,Sofia,Paid,2,334,5665,2025-06-20,2025-10-06
+TXN-00006,Cebu,Meat,Credit Card,Regular,Anna,Paid,8,650,17593,2025-03-18,2025-09-30
+TXN-00007,Davao,Dairy,Debit Card,Regular,Mark,Paid,15,466,7029,2025-02-17,2025-02-02
+TXN-00008,Davao,Beverages,Credit Card,Member,John,Refunded,15,149,17734,2025-09-12,2025-05-23
+TXN-00009,Davao,Snacks,Credit Card,Regular,Kevin,Paid,11,238,18133,2025-03-23,2025-09-09
+TXN-00010,Baguio,Dairy,Debit Card,Regular,Mark,Paid,1,939,7451,2025-07-28,2025-10-22
+TXN-00011,Batangas,Beverages,GCash,Regular,Mark,Paid,18,907,19440,2025-07-28,2025-04-09
+TXN-00012,Davao,Dairy,Cash,Member,Mark,Pending,12,437,15001,2025-03-25,2025-05-17
+TXN-00013,Baguio,Snacks,Credit Card,Regular,Anna,Paid,12,290,10738,2025-01-10,2025-10-05
+TXN-00014,Cebu,Frozen Goods,GCash,Member,Anna,Paid,11,831,5928,2025-01-29,2025-11-09
+TXN-00015,Batangas,Snacks,Credit Card,Regular,John,Paid,8,780,11656,2025-10-31,2025-10-30
+TXN-00016,Cebu,Snacks,Credit Card,Member,Claire,Paid,7,466,18199,2025-04-26,2025-02-13
+TXN-00017,Batangas,Dairy,Cash,Regular,Claire,Paid,2,967,8250,2025-09-26,2025-05-01
+TXN-00018,Baguio,Vegetables,Credit Card,Member,Claire,Paid,11,225,10207,2025-02-16,2025-08-09
+TXN-00019,Manila,Meat,Cash,Member,Kevin,Paid,10,436,19967,2025-12-25,2025-02-16
+TXN-00020,Batangas,Meat,Cash,Member,Kevin,Paid,3,520,1857,2025-04-01,2025-08-25
+TXN-00021,Cebu,Frozen Goods,Cash,Regular,John,Refunded,10,902,18293,2025-02-22,2025-02-18
+TXN-00022,Baguio,Frozen Goods,GCash,Regular,Kevin,Paid,18,282,11299,2025-08-06,2025-07-18
+TXN-00023,Batangas,Meat,Debit Card,Regular,Claire,Paid,14,712,16395,2025-12-14,2025-03-26
+TXN-00024,Manila,Vegetables,GCash,Member,Claire,Paid,18,501,12907,2025-03-18,2025-02-01
+TXN-00025,Manila,Meat,Debit Card,Regular,Mark,Paid,8,326,17635,2025-07-23,2025-06-11
+TXN-00026,Davao,Vegetables,Debit Card,Member,Kevin,Paid,10,278,5592,2025-02-13,2025-03-13
+TXN-00027,Davao,Frozen Goods,Cash,Regular,Anna,Paid,13,220,6402,2025-06-05,2025-01-09
+TXN-00028,Cebu,Beverages,Credit Card,Member,Anna,Paid,8,784,16029,2025-01-02,2025-02-22
+TXN-00029,Batangas,Dairy,Cash,Member,Mark,Paid,4,262,4847,2025-12-23,2025-02-15
+TXN-00030,Batangas,Frozen Goods,Credit Card,Member,Mark,Pending,4,331,14338,2025-11-09,2025-10-21
+TXN-00031,Davao,Frozen Goods,Debit Card,Regular,Mark,Paid,5,90,8502,2025-02-26,2025-10-28
+TXN-00032,Batangas,Snacks,Cash,Regular,Anna,Pending,1,171,10786,2025-10-17,2026-01-09
+TXN-00033,Batangas,Snacks,Credit Card,Regular,Claire,Paid,17,276,4781,2025-02-27,2025-02-08
+TXN-00034,Manila,Snacks,GCash,Member,Mark,Paid,2,343,18991,2025-09-11,2025-12-22
+TXN-00035,Davao,Dairy,Credit Card,Member,John,Paid,8,649,19447,2025-06-29,2025-08-20
+TXN-00036,Baguio,Snacks,Cash,Regular,Mark,Paid,7,316,3528,2025-06-06,2025-09-20
+TXN-00037,Davao,Vegetables,GCash,Regular,Sofia,Paid,15,590,7594,2025-02-04,2025-03-10
+TXN-00038,Baguio,Meat,Credit Card,Regular,Mark,Paid,5,808,4055,2025-03-16,2025-06-29
+TXN-00039,Manila,Beverages,Credit Card,Member,Anna,Pending,2,877,14126,2025-10-16,2025-12-24
+TXN-00040,Cebu,Frozen Goods,Credit Card,Member,Kevin,Refunded,7,500,9344,2025-03-16,2025-07-06
+TXN-00041,Batangas,Vegetables,Credit Card,Member,Mark,Paid,8,498,813,2025-11-25,2025-07-21
+TXN-00042,Manila,Beverages,Credit Card,Member,Kevin,Paid,7,805,11180,2025-03-19,2025-01-14
+TXN-00043,Batangas,Vegetables,GCash,Member,Sofia,Paid,7,110,8621,2025-09-12,2025-08-03
+TXN-00044,Cebu,Vegetables,Debit Card,Regular,John,Paid,14,551,1846,2025-09-22,2025-08-09
+TXN-00045,Cebu,Frozen Goods,GCash,Member,Kevin,Paid,18,196,17691,2025-10-31,2025-10-14
+TXN-00046,Manila,Meat,GCash,Member,Claire,Pending,6,735,17268,2025-03-08,2025-09-02
+TXN-00047,Cebu,Snacks,GCash,Member,Mark,Paid,4,994,2796,2025-08-09,2025-12-23
+TXN-00048,Baguio,Dairy,Debit Card,Member,Sofia,Paid,10,839,12112,2025-06-13,2025-09-16
+TXN-00049,Cebu,Meat,Cash,Member,Sofia,Paid,18,383,14788,2025-08-08,2025-02-28
+TXN-00050,Batangas,Dairy,Debit Card,Regular,Kevin,Paid,12,930,5136,2025-06-21,2025-02-06
+TXN-00051,Batangas,Frozen Goods,GCash,Member,John,Paid,16,940,7227,2025-09-11,2025-11-25
+TXN-00052,Batangas,Frozen Goods,Credit Card,Member,Anna,Paid,7,191,3818,2025-07-29,2025-07-13
+TXN-00053,Batangas,Frozen Goods,Credit Card,Member,Mark,Paid,6,93,8010,2025-07-07,2025-11-30
+TXN-00054,Baguio,Beverages,GCash,Regular,Sofia,Paid,5,193,2793,2025-07-10,2025-02-20
+TXN-00055,Davao,Dairy,Credit Card,Regular,John,Paid,3,914,17109,2025-08-03,2025-02-02
+TXN-00056,Manila,Meat,GCash,Regular,Claire,Pending,12,382,15958,2025-03-27,2025-04-09
+TXN-00057,Batangas,Meat,Credit Card,Member,Sofia,Paid,15,546,16032,2025-04-16,2025-02-13
+TXN-00058,Cebu,Vegetables,Debit Card,Regular,John,Paid,10,445,7792,2025-11-28,2025-12-18
+TXN-00059,Batangas,Vegetables,Cash,Member,Anna,Paid,19,104,6498,2025-10-23,2025-12-01
+TXN-00060,Cebu,Vegetables,Cash,Member,Anna,Paid,16,356,7352,2025-01-19,2025-11-07
+TXN-00061,Cebu,Frozen Goods,Debit Card,Regular,Sofia,Paid,11,919,11821,2025-02-16,2025-02-17
+TXN-00062,Batangas,Meat,Debit Card,Member,Sofia,Refunded,8,472,18039,2025-03-06,2025-09-28
+TXN-00063,Baguio,Dairy,GCash,Member,Kevin,Paid,3,466,11925,2025-05-26,2025-11-08
+TXN-00064,Cebu,Frozen Goods,GCash,Member,Mark,Paid,7,722,4287,2025-10-13,2025-03-05
+TXN-00065,Cebu,Beverages,GCash,Regular,John,Paid,7,846,136,2025-03-07,2025-01-20
+TXN-00066,Batangas,Vegetables,Credit Card,Member,Sofia,Paid,14,374,18271,2025-01-05,2025-12-14
+TXN-00067,Cebu,Frozen Goods,GCash,Member,Mark,Refunded,2,759,6383,2025-04-03,2025-04-12
+TXN-00068,Cebu,Frozen Goods,Debit Card,Regular,Kevin,Refunded,10,720,15302,2025-12-19,2025-02-07
+TXN-00069,Batangas,Beverages,Cash,Member,Mark,Paid,19,129,8160,2025-04-04,2025-04-18
+TXN-00070,Batangas,Snacks,Credit Card,Member,Sofia,Paid,9,80,8165,2025-04-16,2025-04-03
+TXN-00071,Manila,Meat,GCash,Regular,Anna,Paid,16,161,3980,2025-05-13,2025-11-05
+TXN-00072,Baguio,Dairy,Credit Card,Member,John,Pending,19,607,6032,2025-12-07,2025-07-05
+TXN-00073,Baguio,Snacks,Credit Card,Member,John,Paid,18,914,8428,2025-11-10,2025-08-05
+TXN-00074,Cebu,Vegetables,GCash,Member,Anna,Pending,9,766,6433,2025-03-20,2025-01-29
+TXN-00075,Baguio,Frozen Goods,Credit Card,Member,Sofia,Paid,16,613,13970,2025-07-31,2025-02-06
+TXN-00076,Cebu,Beverages,Cash,Member,John,Paid,13,699,11368,2025-01-08,2026-01-08
+TXN-00077,Manila,Beverages,Debit Card,Regular,Sofia,Paid,10,521,5167,2025-06-08,2025-11-17
+TXN-00078,Batangas,Meat,Debit Card,Regular,Kevin,Pending,14,123,15716,2025-09-25,2025-01-19
+TXN-00079,Batangas,Snacks,Cash,Regular,Sofia,Refunded,12,602,12175,2025-05-29,2025-12-12
+TXN-00080,Batangas,Meat,Credit Card,Regular,Mark,Paid,19,528,17145,2025-12-16,2025-07-16
+TXN-00081,Baguio,Frozen Goods,GCash,Member,Anna,Paid,7,638,8073,2025-04-01,2025-03-20
+TXN-00082,Manila,Meat,Credit Card,Member,Sofia,Paid,15,436,10102,2025-08-24,2025-06-17
+TXN-00083,Baguio,Dairy,Cash,Member,Kevin,Paid,16,748,7987,2025-10-16,2025-04-01
+TXN-00084,Baguio,Beverages,Credit Card,Member,Claire,Paid,8,931,514,2025-12-22,2025-09-22
+TXN-00085,Manila,Beverages,Debit Card,Member,Anna,Paid,10,613,6950,2025-06-17,2025-07-28
+TXN-00086,Manila,Vegetables,Credit Card,Regular,John,Refunded,4,979,2829,2025-07-12,2025-08-01
+TXN-00087,Manila,Vegetables,Cash,Regular,Mark,Paid,19,482,12029,2025-07-06,2025-09-29
+TXN-00088,Manila,Frozen Goods,Debit Card,Member,John,Refunded,19,461,15088,2025-09-28,2025-09-21
+TXN-00089,Batangas,Dairy,Credit Card,Member,Kevin,Paid,15,516,3997,2025-04-24,2025-10-01
+TXN-00090,Davao,Snacks,Credit Card,Member,Kevin,Paid,14,648,2269,2025-01-11,2025-12-09
+TXN-00091,Davao,Meat,Debit Card,Regular,John,Paid,1,670,13663,2025-02-24,2025-08-03
+TXN-00092,Manila,Frozen Goods,GCash,Member,Anna,Paid,16,958,18362,2025-09-15,2026-01-10
+TXN-00093,Davao,Vegetables,Debit Card,Member,John,Paid,10,786,12988,2025-03-06,2025-03-06
+TXN-00094,Davao,Meat,GCash,Member,Sofia,Paid,19,297,4670,2025-06-21,2025-01-13
+TXN-00095,Manila,Vegetables,Cash,Regular,John,Paid,3,630,1615,2025-09-29,2025-07-30
+TXN-00096,Davao,Meat,Cash,Member,Mark,Paid,5,169,17058,2025-05-30,2025-11-09
+TXN-00097,Baguio,Snacks,Debit Card,Regular,Mark,Paid,9,116,12734,2025-12-28,2025-06-24
+TXN-00098,Cebu,Frozen Goods,Debit Card,Regular,Claire,Paid,18,622,19351,2025-05-26,2025-09-14
+TXN-00099,Cebu,Meat,Cash,Regular,Mark,Refunded,11,376,13898,2025-07-28,2025-04-12
+TXN-00100,Manila,Dairy,GCash,Regular,John,Pending,16,969,4577,2025-10-13,2025-01-17
+TXN-00101,Batangas,Beverages,Cash,Regular,Mark,Paid,2,752,16555,2025-01-10,2025-07-17
+TXN-00102,Manila,Dairy,Debit Card,Regular,Anna,Paid,12,519,19464,2025-08-15,2025-09-16
+TXN-00103,Batangas,Dairy,Cash,Member,Mark,Paid,6,542,9651,2025-07-05,2025-09-02
+TXN-00104,Cebu,Beverages,Debit Card,Member,Sofia,Pending,11,750,14279,2025-03-03,2025-12-15
+TXN-00105,Manila,Dairy,Debit Card,Member,Anna,Paid,8,712,139,2025-03-26,2025-09-07
+TXN-00106,Baguio,Meat,Cash,Regular,Claire,Paid,12,335,10322,2025-05-14,2025-04-16
+TXN-00107,Davao,Meat,GCash,Member,Sofia,Paid,2,963,16216,2025-11-19,2025-07-02
+TXN-00108,Batangas,Meat,Credit Card,Regular,John,Paid,9,657,18384,2025-10-24,2025-06-05
+TXN-00109,Davao,Beverages,Cash,Regular,John,Paid,15,361,18701,2025-06-20,2025-10-15
+TXN-00110,Davao,Dairy,Credit Card,Regular,John,Paid,2,358,16149,2025-08-01,2025-06-19
+TXN-00111,Manila,Beverages,Cash,Member,Sofia,Paid,1,824,4896,2025-01-18,2025-02-17
+TXN-00112,Davao,Meat,Credit Card,Regular,Sofia,Paid,10,146,4706,2025-11-10,2025-02-13
+TXN-00113,Baguio,Dairy,GCash,Regular,Sofia,Paid,2,162,17767,2025-03-01,2025-11-18
+TXN-00114,Davao,Dairy,GCash,Member,Anna,Paid,12,686,8875,2025-03-29,2025-11-03
+TXN-00115,Manila,Vegetables,Cash,Member,Kevin,Pending,8,505,14964,2025-01-27,2025-08-10
+TXN-00116,Baguio,Vegetables,Debit Card,Regular,Anna,Paid,5,512,14293,2025-03-09,2025-01-02
+TXN-00117,Cebu,Snacks,Credit Card,Regular,John,Refunded,1,997,14776,2025-10-05,2025-07-20
+TXN-00118,Davao,Frozen Goods,Debit Card,Member,Kevin,Paid,15,181,10557,2025-02-09,2025-05-25
+TXN-00119,Manila,Vegetables,Debit Card,Member,Mark,Paid,6,979,17299,2025-04-19,2026-01-14
+TXN-00120,Cebu,Beverages,Debit Card,Member,John,Pending,12,978,16144,2025-03-15,2025-01-29
+TXN-00121,Cebu,Vegetables,GCash,Regular,Claire,Paid,8,170,15166,2025-03-07,2025-12-09
+TXN-00122,Batangas,Snacks,Cash,Member,Anna,Refunded,13,246,18995,2025-06-17,2025-12-05
+TXN-00123,Baguio,Dairy,Cash,Member,Sofia,Paid,19,855,346,2025-09-19,2025-10-06
+TXN-00124,Davao,Snacks,GCash,Member,Anna,Refunded,1,531,6616,2025-10-01,2025-02-11
+TXN-00125,Manila,Dairy,GCash,Regular,Sofia,Paid,11,683,16900,2025-12-03,2025-11-29
+TXN-00126,Batangas,Dairy,Cash,Member,Kevin,Paid,1,843,13442,2025-12-24,2025-05-28
+TXN-00127,Baguio,Frozen Goods,Debit Card,Member,Claire,Paid,8,946,16591,2025-08-25,2025-12-12
+TXN-00128,Batangas,Vegetables,Credit Card,Member,Kevin,Pending,5,821,9130,2025-08-03,2025-06-28
+TXN-00129,Baguio,Beverages,Credit Card,Member,Claire,Pending,17,88,1521,2025-10-13,2025-11-12
+TXN-00130,Baguio,Beverages,Credit Card,Member,Anna,Refunded,8,615,13070,2025-05-29,2025-11-22
+TXN-00131,Davao,Meat,Debit Card,Regular,Sofia,Refunded,10,561,7383,2025-11-14,2025-06-17
+TXN-00132,Baguio,Dairy,Cash,Regular,Kevin,Paid,2,523,16045,2025-04-17,2025-05-04
+TXN-00133,Batangas,Beverages,GCash,Regular,Claire,Paid,9,210,355,2025-05-21,2025-03-16
+TXN-00134,Baguio,Frozen Goods,Cash,Member,John,Paid,3,338,11119,2025-03-17,2025-08-28
+TXN-00135,Davao,Dairy,Debit Card,Regular,John,Paid,18,249,15587,2025-01-09,2025-09-07
+TXN-00136,Davao,Frozen Goods,GCash,Regular,Kevin,Paid,7,837,9129,2025-07-15,2025-09-21
+TXN-00137,Batangas,Beverages,Debit Card,Regular,Sofia,Paid,15,577,19446,2025-10-22,2025-09-10
+TXN-00138,Cebu,Beverages,Credit Card,Member,Kevin,Paid,18,966,2382,2025-10-07,2025-12-24
+TXN-00139,Cebu,Meat,Credit Card,Member,Anna,Paid,3,734,8844,2025-04-28,2025-04-22
+TXN-00140,Baguio,Beverages,Debit Card,Regular,Claire,Paid,14,552,17961,2025-10-17,2025-06-30
+TXN-00141,Manila,Dairy,GCash,Regular,Anna,Paid,2,297,10019,2025-03-02,2025-07-08
+TXN-00142,Baguio,Dairy,GCash,Member,John,Paid,14,432,13435,2025-12-01,2025-11-05
+TXN-00143,Batangas,Dairy,Cash,Member,Claire,Paid,11,267,691,2025-11-02,2025-07-27
+TXN-00144,Batangas,Meat,Credit Card,Regular,Kevin,Paid,16,136,6377,2025-02-20,2025-08-23
+TXN-00145,Batangas,Meat,Cash,Member,Anna,Paid,8,131,2360,2025-02-21,2025-01-25
+TXN-00146,Batangas,Beverages,Cash,Regular,Mark,Paid,7,111,11239,2025-05-02,2025-01-27
+TXN-00147,Batangas,Snacks,Debit Card,Member,Sofia,Paid,11,848,447,2025-06-16,2025-08-07
+TXN-00148,Davao,Snacks,Debit Card,Regular,Sofia,Paid,3,549,4543,2025-01-08,2025-12-13
+TXN-00149,Cebu,Meat,Cash,Regular,Mark,Paid,17,91,11188,2025-02-14,2026-01-14
+TXN-00150,Batangas,Beverages,Credit Card,Member,John,Paid,14,61,8874,2025-12-10,2025-01-11
+TXN-00151,Manila,Snacks,Debit Card,Regular,Claire,Paid,6,882,6969,2025-09-02,2025-01-18
+TXN-00152,Manila,Beverages,Cash,Regular,Sofia,Paid,8,795,19522,2025-10-11,2025-09-03
+TXN-00153,Manila,Beverages,Cash,Regular,Mark,Pending,5,890,2945,2025-04-17,2025-07-26
+TXN-00154,Manila,Beverages,Cash,Member,Kevin,Pending,8,692,12486,2025-01-27,2025-09-16
+TXN-00155,Davao,Vegetables,Cash,Member,Mark,Paid,2,164,1365,2025-07-12,2025-04-23
+TXN-00156,Manila,Dairy,Cash,Member,John,Paid,15,267,12545,2025-12-03,2025-07-25
+TXN-00157,Batangas,Beverages,Cash,Regular,John,Paid,12,698,13038,2025-12-23,2025-01-28
+TXN-00158,Baguio,Vegetables,Debit Card,Member,Anna,Paid,17,155,11259,2025-03-03,2025-03-13
+TXN-00159,Manila,Meat,Credit Card,Regular,Sofia,Pending,1,740,2374,2025-03-03,2025-06-26
+TXN-00160,Davao,Snacks,Cash,Regular,Anna,Paid,15,577,18954,2025-10-09,2025-07-22
+TXN-00161,Davao,Dairy,GCash,Member,Mark,Paid,14,521,10582,2025-05-01,2025-09-06
+TXN-00162,Manila,Snacks,Debit Card,Member,Claire,Paid,16,803,19061,2025-10-07,2025-04-29
+TXN-00163,Baguio,Dairy,Debit Card,Regular,Claire,Pending,9,895,1168,2025-02-08,2025-01-10
+TXN-00164,Manila,Snacks,Cash,Regular,John,Paid,1,942,14806,2025-10-04,2025-03-28
+TXN-00165,Davao,Dairy,Debit Card,Member,Claire,Paid,17,436,6074,2025-04-04,2025-01-24
+TXN-00166,Cebu,Snacks,Cash,Member,Claire,Paid,13,275,11028,2025-04-25,2025-08-29
+TXN-00167,Batangas,Snacks,Credit Card,Member,Claire,Paid,5,530,2050,2025-06-25,2025-03-15
+TXN-00168,Davao,Snacks,Credit Card,Regular,Mark,Paid,10,803,19577,2025-05-01,2025-01-28
+TXN-00169,Manila,Snacks,Debit Card,Regular,Claire,Paid,6,457,10511,2025-01-13,2025-12-16
+TXN-00170,Batangas,Meat,Debit Card,Regular,Kevin,Pending,19,506,13488,2025-06-12,2025-03-23
+TXN-00171,Manila,Beverages,GCash,Regular,Claire,Pending,13,702,17871,2025-10-02,2025-03-26
+TXN-00172,Manila,Frozen Goods,Debit Card,Regular,Claire,Refunded,1,947,4374,2025-06-25,2025-07-19
+TXN-00173,Cebu,Vegetables,GCash,Member,Anna,Paid,15,760,2385,2025-12-03,2025-02-13
+TXN-00174,Batangas,Frozen Goods,Credit Card,Member,Mark,Refunded,14,673,19690,2025-11-20,2025-09-21
+TXN-00175,Batangas,Frozen Goods,Credit Card,Regular,John,Paid,8,688,19408,2025-06-22,2025-04-03
+TXN-00176,Cebu,Dairy,Cash,Regular,Anna,Paid,10,70,7145,2025-10-02,2025-12-06
+TXN-00177,Davao,Beverages,Credit Card,Member,Sofia,Paid,9,708,1718,2025-03-05,2025-03-26
+TXN-00178,Manila,Dairy,GCash,Member,Mark,Paid,17,650,11079,2025-04-11,2025-10-28
+TXN-00179,Baguio,Beverages,Debit Card,Member,Kevin,Paid,9,864,8662,2025-11-18,2025-10-24
+TXN-00180,Manila,Beverages,Cash,Member,Mark,Paid,3,967,12126,2025-03-07,2025-05-16
+TXN-00181,Manila,Snacks,GCash,Regular,Sofia,Paid,11,252,7943,2025-11-27,2025-10-09
+TXN-00182,Davao,Meat,Debit Card,Member,Sofia,Refunded,12,466,9995,2025-02-14,2025-03-01
+TXN-00183,Manila,Snacks,Cash,Regular,Sofia,Paid,10,465,12066,2025-03-28,2025-12-26
+TXN-00184,Cebu,Meat,Credit Card,Member,John,Paid,17,497,17832,2025-03-08,2025-12-09
+TXN-00185,Cebu,Dairy,GCash,Member,Claire,Paid,17,561,5389,2025-09-16,2025-08-30
+TXN-00186,Batangas,Meat,Debit Card,Member,Mark,Paid,11,134,18906,2025-07-24,2026-01-04
+TXN-00187,Baguio,Dairy,Cash,Regular,Claire,Paid,4,216,18912,2025-06-27,2025-12-09
+TXN-00188,Manila,Frozen Goods,Cash,Regular,Claire,Paid,7,433,3133,2025-10-07,2025-04-09
+TXN-00189,Manila,Frozen Goods,Credit Card,Member,Kevin,Paid,14,517,8960,2025-12-10,2025-03-04
+TXN-00190,Davao,Meat,Debit Card,Regular,Sofia,Paid,7,121,7913,2025-01-17,2025-09-22
+TXN-00191,Cebu,Meat,Credit Card,Regular,John,Paid,8,859,17898,2025-10-23,2025-04-24
+TXN-00192,Baguio,Dairy,Credit Card,Member,Kevin,Refunded,1,570,13960,2025-07-21,2025-05-27
+TXN-00193,Batangas,Snacks,Debit Card,Member,Anna,Paid,4,842,14394,2025-06-21,2025-08-05
+TXN-00194,Cebu,Dairy,Debit Card,Regular,John,Paid,12,522,3721,2025-09-19,2025-09-14
+TXN-00195,Batangas,Snacks,Debit Card,Regular,Claire,Refunded,3,307,17238,2025-07-13,2025-11-13
+TXN-00196,Davao,Frozen Goods,GCash,Regular,John,Paid,13,324,2447,2025-05-29,2025-11-13
+TXN-00197,Davao,Beverages,Debit Card,Member,Sofia,Paid,6,799,14982,2025-02-04,2025-12-29
+TXN-00198,Manila,Meat,Cash,Member,Anna,Refunded,11,69,17210,2025-01-29,2025-09-16
+TXN-00199,Baguio,Snacks,Credit Card,Regular,Sofia,Paid,4,539,5023,2025-09-20,2025-07-14
+TXN-00200,Batangas,Dairy,GCash,Member,Anna,Paid,16,794,19133,2025-08-09,2025-12-14
+TXN-00201,Cebu,Frozen Goods,Debit Card,Member,Kevin,Paid,7,539,15711,2025-02-22,2025-01-15
+TXN-00202,Davao,Snacks,GCash,Regular,Claire,Paid,11,782,15467,2025-10-06,2025-11-01
+TXN-00203,Manila,Dairy,Debit Card,Regular,Anna,Paid,1,375,19299,2025-12-19,2025-04-14
+TXN-00204,Manila,Meat,GCash,Member,Anna,Paid,7,578,9166,2025-03-17,2025-09-03
+TXN-00205,Batangas,Meat,Credit Card,Member,Anna,Paid,12,941,3379,2025-06-25,2025-09-03
+TXN-00206,Davao,Vegetables,Credit Card,Regular,John,Paid,7,138,19468,2025-01-10,2025-11-09
+TXN-00207,Baguio,Beverages,Cash,Member,Kevin,Paid,7,535,3907,2025-04-27,2025-09-26
+TXN-00208,Davao,Vegetables,Cash,Member,John,Paid,10,757,14065,2025-10-07,2025-08-13
+TXN-00209,Batangas,Frozen Goods,Debit Card,Regular,Claire,Paid,16,399,16223,2025-08-06,2025-08-09
+TXN-00210,Batangas,Snacks,Credit Card,Regular,Anna,Paid,8,133,17091,2025-06-24,2025-11-08
+TXN-00211,Davao,Frozen Goods,GCash,Member,Kevin,Paid,9,436,734,2025-08-22,2026-01-02
+TXN-00212,Batangas,Dairy,GCash,Member,Kevin,Pending,9,136,12871,2025-09-09,2025-08-06
+TXN-00213,Davao,Meat,GCash,Member,Mark,Paid,2,356,17558,2025-10-22,2025-01-05
+TXN-00214,Cebu,Vegetables,Cash,Regular,Claire,Paid,13,899,18398,2025-11-18,2025-02-06
+TXN-00215,Davao,Vegetables,GCash,Member,Kevin,Paid,13,203,14440,2025-01-06,2025-06-28
+TXN-00216,Davao,Vegetables,Cash,Member,Anna,Paid,4,489,688,2025-01-21,2025-09-15
+TXN-00217,Batangas,Frozen Goods,Cash,Regular,Anna,Pending,12,789,3331,2025-03-14,2025-01-18
+TXN-00218,Batangas,Meat,Debit Card,Regular,Kevin,Paid,17,313,6451,2025-11-26,2025-07-19
+TXN-00219,Manila,Snacks,GCash,Member,John,Pending,2,784,3938,2025-02-05,2025-11-15
+TXN-00220,Manila,Dairy,GCash,Regular,Claire,Paid,13,470,2073,2025-08-21,2025-02-18
+TXN-00221,Cebu,Snacks,Credit Card,Regular,Anna,Paid,18,542,14446,2025-08-04,2025-03-04
+TXN-00222,Manila,Frozen Goods,Debit Card,Member,Kevin,Paid,15,682,5144,2025-07-25,2025-03-11
+TXN-00223,Davao,Dairy,Credit Card,Regular,Anna,Refunded,8,460,10347,2025-02-13,2025-05-28
+TXN-00224,Batangas,Vegetables,Debit Card,Regular,Kevin,Paid,15,222,11772,2025-04-01,2025-12-26
+TXN-00225,Manila,Beverages,GCash,Member,Claire,Paid,1,53,10371,2025-11-12,2026-01-02
+TXN-00226,Manila,Frozen Goods,Cash,Regular,Kevin,Paid,10,903,6783,2025-04-03,2025-06-12
+TXN-00227,Cebu,Frozen Goods,Cash,Member,Mark,Paid,12,689,11344,2025-12-05,2025-08-16
+TXN-00228,Cebu,Meat,Cash,Member,Kevin,Pending,5,521,6883,2025-03-24,2025-12-14
+TXN-00229,Davao,Snacks,Cash,Regular,Kevin,Paid,9,159,5694,2025-11-29,2025-08-19
+TXN-00230,Batangas,Frozen Goods,Cash,Regular,Claire,Paid,8,916,3922,2025-10-09,2026-01-06
+TXN-00231,Cebu,Frozen Goods,Credit Card,Regular,Kevin,Paid,16,86,3489,2025-01-21,2025-06-28
+TXN-00232,Manila,Vegetables,Debit Card,Member,Claire,Paid,14,632,6014,2025-08-16,2025-12-12
+TXN-00233,Batangas,Vegetables,GCash,Regular,Mark,Pending,13,850,18264,2025-05-10,2025-02-26
+TXN-00234,Batangas,Dairy,Credit Card,Member,Claire,Paid,13,80,3788,2025-06-24,2025-03-20
+TXN-00235,Manila,Beverages,Debit Card,Regular,Anna,Paid,5,430,14783,2025-04-18,2025-09-28
+TXN-00236,Cebu,Meat,Cash,Regular,Claire,Refunded,16,317,13180,2025-10-10,2025-07-26
+TXN-00237,Manila,Beverages,Debit Card,Regular,Mark,Paid,11,60,10016,2025-03-12,2025-10-09
+TXN-00238,Batangas,Dairy,Debit Card,Member,Sofia,Paid,5,393,5137,2025-02-19,2025-08-17
+TXN-00239,Baguio,Vegetables,Cash,Regular,Kevin,Paid,13,889,13553,2025-04-05,2025-08-28
+TXN-00240,Baguio,Snacks,Cash,Regular,Claire,Paid,11,593,8740,2025-10-06,2025-10-16
+TXN-00241,Davao,Vegetables,Cash,Member,Kevin,Paid,19,618,181,2025-12-03,2025-03-24
+TXN-00242,Manila,Meat,GCash,Member,John,Pending,3,215,6378,2025-05-12,2025-12-01
+TXN-00243,Manila,Vegetables,Cash,Regular,Anna,Paid,15,749,16178,2025-10-03,2025-09-08
+TXN-00244,Davao,Meat,GCash,Regular,Anna,Paid,7,391,15636,2025-01-13,2025-07-13
+TXN-00245,Davao,Meat,Cash,Regular,John,Pending,7,531,17890,2025-01-03,2025-04-17
+TXN-00246,Davao,Meat,GCash,Member,John,Paid,6,68,7510,2025-08-12,2025-07-09
+TXN-00247,Batangas,Dairy,Debit Card,Member,Claire,Paid,3,677,16026,2025-06-24,2025-10-04
+TXN-00248,Manila,Meat,Credit Card,Member,John,Paid,13,233,15600,2025-03-31,2025-03-16
+TXN-00249,Batangas,Meat,Debit Card,Member,Sofia,Pending,7,831,1580,2025-08-29,2025-01-11
+TXN-00250,Davao,Snacks,Debit Card,Regular,Kevin,Paid,5,594,9371,2025-02-04,2025-05-04
+TXN-00251,Manila,Beverages,Cash,Member,Kevin,Paid,18,59,3698,2025-01-14,2025-08-05
+TXN-00252,Batangas,Frozen Goods,GCash,Member,Mark,Refunded,8,641,15132,2025-07-14,2025-10-18
+TXN-00253,Batangas,Beverages,Credit Card,Member,John,Paid,17,241,8093,2025-11-02,2025-02-10
+TXN-00254,Davao,Meat,Cash,Regular,John,Paid,1,369,10995,2025-11-30,2025-07-13
+TXN-00255,Manila,Snacks,Cash,Regular,Sofia,Refunded,14,751,15467,2025-08-01,2025-05-08
+TXN-00256,Davao,Vegetables,Cash,Member,Anna,Paid,17,629,7744,2025-01-03,2025-10-17
+TXN-00257,Manila,Snacks,Debit Card,Member,Anna,Paid,10,524,12048,2025-06-28,2025-03-13
+TXN-00258,Baguio,Meat,GCash,Regular,Kevin,Pending,12,909,18242,2025-02-09,2025-05-18
+TXN-00259,Cebu,Snacks,GCash,Regular,Kevin,Paid,16,686,2699,2025-06-13,2025-05-25
+TXN-00260,Cebu,Snacks,Credit Card,Regular,Claire,Paid,14,476,5913,2025-11-03,2025-12-21
+TXN-00261,Cebu,Meat,GCash,Regular,Sofia,Refunded,16,897,3953,2025-08-23,2025-10-27
+TXN-00262,Davao,Dairy,GCash,Regular,Mark,Refunded,8,108,18776,2025-09-14,2026-01-06
+TXN-00263,Baguio,Snacks,Cash,Regular,Mark,Paid,10,485,1601,2025-12-26,2025-12-12
+TXN-00264,Manila,Frozen Goods,Cash,Regular,Sofia,Paid,17,146,8522,2025-04-26,2025-09-27
+TXN-00265,Batangas,Frozen Goods,Debit Card,Regular,Mark,Paid,18,545,7650,2025-02-21,2025-05-20
+TXN-00266,Manila,Snacks,Cash,Member,Anna,Paid,16,836,4350,2025-05-22,2025-02-22
+TXN-00267,Batangas,Dairy,Cash,Member,Mark,Paid,17,710,7091,2025-03-27,2025-01-18
+TXN-00268,Manila,Vegetables,Cash,Member,Mark,Paid,16,327,16598,2025-02-15,2025-06-15
+TXN-00269,Baguio,Meat,Cash,Member,Sofia,Paid,19,314,4506,2025-11-28,2025-01-14
+TXN-00270,Batangas,Frozen Goods,Debit Card,Member,Sofia,Paid,8,58,18831,2025-08-26,2025-07-10
+TXN-00271,Davao,Vegetables,Cash,Member,Mark,Paid,6,506,1141,2025-01-10,2025-12-07
+TXN-00272,Manila,Snacks,Credit Card,Regular,John,Paid,6,844,7027,2025-06-01,2025-12-20
+TXN-00273,Manila,Vegetables,Credit Card,Regular,Sofia,Paid,9,322,16495,2025-03-02,2025-12-29
+TXN-00274,Batangas,Beverages,Credit Card,Member,Claire,Paid,4,989,7971,2025-01-18,2025-12-19
+TXN-00275,Davao,Frozen Goods,Credit Card,Member,Claire,Paid,12,862,6475,2025-03-27,2025-09-22
+TXN-00276,Davao,Snacks,Cash,Regular,Anna,Paid,12,57,3776,2025-05-17,2025-11-09
+TXN-00277,Baguio,Meat,Credit Card,Regular,Mark,Paid,17,257,13117,2025-08-18,2025-08-10
+TXN-00278,Davao,Dairy,Cash,Regular,John,Paid,15,963,3165,2025-05-08,2025-04-15
+TXN-00279,Davao,Snacks,Debit Card,Member,Anna,Pending,9,686,2136,2025-04-14,2025-12-06
+TXN-00280,Davao,Meat,Credit Card,Regular,Mark,Paid,7,172,3146,2025-07-05,2025-07-18
+TXN-00281,Cebu,Dairy,GCash,Member,Sofia,Pending,10,82,17024,2025-06-27,2025-10-28
+TXN-00282,Baguio,Dairy,Credit Card,Member,Claire,Paid,16,562,176,2025-12-23,2025-12-26
+TXN-00283,Manila,Snacks,Credit Card,Regular,Kevin,Paid,12,253,19551,2025-01-06,2026-01-04
+TXN-00284,Batangas,Vegetables,Cash,Regular,John,Refunded,7,567,15980,2025-12-07,2025-06-19
+TXN-00285,Manila,Vegetables,Credit Card,Member,Kevin,Paid,18,858,16507,2025-11-03,2025-05-30
+TXN-00286,Baguio,Dairy,GCash,Regular,Claire,Paid,15,566,17159,2025-02-05,2025-09-07
+TXN-00287,Batangas,Vegetables,Cash,Regular,Kevin,Paid,6,492,4367,2025-11-23,2025-09-14
+TXN-00288,Baguio,Beverages,Cash,Member,Sofia,Paid,12,641,6088,2025-12-22,2025-02-12
+TXN-00289,Davao,Dairy,Debit Card,Regular,Mark,Paid,11,835,8780,2025-10-08,2025-07-22
+TXN-00290,Batangas,Dairy,Debit Card,Member,Sofia,Paid,3,738,1585,2025-10-27,2025-09-02
+TXN-00291,Davao,Meat,Credit Card,Member,Kevin,Paid,2,899,14813,2025-01-14,2025-06-07
+TXN-00292,Manila,Vegetables,Debit Card,Regular,Sofia,Paid,6,882,2519,2025-08-25,2025-10-14
+TXN-00293,Manila,Dairy,Debit Card,Member,Claire,Pending,5,388,15412,2025-10-12,2025-10-10
+TXN-00294,Batangas,Beverages,Debit Card,Member,John,Paid,18,487,3595,2025-11-26,2025-08-27
+TXN-00295,Batangas,Meat,Cash,Regular,Sofia,Paid,16,494,17240,2025-02-19,2025-01-20
+TXN-00296,Baguio,Snacks,Cash,Regular,Claire,Refunded,8,185,10816,2025-09-18,2025-02-23
+TXN-00297,Baguio,Dairy,Cash,Regular,John,Paid,11,436,12542,2025-04-20,2025-03-27
+TXN-00298,Davao,Beverages,Debit Card,Member,Mark,Paid,10,74,18263,2025-07-16,2025-10-01
+TXN-00299,Batangas,Frozen Goods,Cash,Member,Kevin,Paid,12,555,13061,2025-09-09,2025-12-27
+TXN-00300,Manila,Beverages,Debit Card,Regular,Mark,Paid,6,374,10407,2025-03-29,2025-08-02
+TXN-00301,Baguio,Beverages,Cash,Member,Anna,Paid,5,744,6587,2025-11-09,2025-12-28
+TXN-00302,Baguio,Meat,Cash,Regular,Claire,Paid,9,729,9764,2025-01-26,2025-04-15
+TXN-00303,Manila,Snacks,GCash,Regular,John,Pending,16,387,16460,2025-09-19,2025-07-12
+TXN-00304,Baguio,Frozen Goods,Credit Card,Member,Sofia,Paid,14,739,16742,2025-05-24,2025-06-27
+TXN-00305,Davao,Vegetables,Debit Card,Regular,Mark,Paid,8,934,4175,2025-03-01,2025-05-28
+TXN-00306,Batangas,Vegetables,GCash,Member,John,Paid,19,144,17602,2025-12-22,2025-03-23
+TXN-00307,Manila,Beverages,Cash,Member,Claire,Paid,14,594,15385,2025-09-25,2025-07-13
+TXN-00308,Batangas,Meat,Debit Card,Regular,Anna,Refunded,7,672,7731,2025-03-16,2025-02-07
+TXN-00309,Baguio,Meat,Cash,Member,Mark,Paid,5,195,3117,2025-01-03,2026-01-13
+TXN-00310,Baguio,Vegetables,Credit Card,Regular,Kevin,Paid,18,942,18142,2025-03-04,2025-11-23
+TXN-00311,Manila,Frozen Goods,GCash,Member,John,Refunded,2,280,18281,2025-08-24,2025-06-04
+TXN-00312,Davao,Snacks,Credit Card,Member,Kevin,Paid,11,833,884,2025-08-17,2025-05-11
+TXN-00313,Cebu,Frozen Goods,GCash,Member,John,Paid,8,897,5791,2025-10-02,2025-03-01
+TXN-00314,Manila,Dairy,Cash,Regular,John,Paid,1,544,15865,2025-01-18,2025-08-13
+TXN-00315,Cebu,Dairy,Credit Card,Member,Claire,Refunded,12,87,3296,2025-03-21,2025-09-07
+TXN-00316,Cebu,Snacks,Credit Card,Regular,Claire,Paid,2,474,9652,2025-08-03,2025-08-29
+TXN-00317,Davao,Vegetables,Cash,Member,Claire,Refunded,18,696,8632,2025-06-20,2026-01-10
+TXN-00318,Cebu,Snacks,Credit Card,Member,Sofia,Paid,7,895,17046,2025-11-25,2025-10-21
+TXN-00319,Cebu,Meat,Debit Card,Regular,John,Paid,17,796,4846,2025-09-12,2025-10-15
+TXN-00320,Davao,Dairy,GCash,Regular,Mark,Refunded,14,486,3099,2025-05-06,2025-07-24
+TXN-00321,Cebu,Beverages,GCash,Regular,Kevin,Paid,7,880,17677,2025-09-12,2025-04-10
+TXN-00322,Cebu,Beverages,GCash,Regular,Claire,Paid,3,417,11402,2025-03-13,2025-12-17
+TXN-00323,Cebu,Vegetables,Debit Card,Regular,Claire,Paid,6,394,16552,2025-02-07,2025-06-26
+TXN-00324,Manila,Meat,GCash,Member,Kevin,Paid,2,209,15695,2025-11-20,2025-09-20
+TXN-00325,Manila,Frozen Goods,Cash,Member,Kevin,Paid,17,599,18912,2025-07-23,2025-09-29
+TXN-00326,Manila,Meat,Credit Card,Regular,John,Paid,12,711,6300,2025-06-21,2025-05-24
+TXN-00327,Davao,Beverages,Debit Card,Member,Claire,Paid,12,961,5496,2025-08-11,2025-07-09
+TXN-00328,Baguio,Beverages,GCash,Member,Kevin,Paid,17,869,13510,2025-08-05,2025-09-30
+TXN-00329,Cebu,Dairy,Cash,Member,Sofia,Paid,10,590,13303,2025-09-02,2025-01-21
+TXN-00330,Cebu,Meat,Credit Card,Regular,Sofia,Paid,3,193,3698,2025-12-02,2025-11-30
+TXN-00331,Davao,Meat,Credit Card,Member,Claire,Paid,18,637,10664,2025-07-10,2025-10-28
+TXN-00332,Cebu,Beverages,Debit Card,Member,Kevin,Refunded,13,706,12848,2025-10-25,2025-02-16
+TXN-00333,Manila,Frozen Goods,Debit Card,Member,John,Paid,12,790,17057,2025-11-16,2025-04-06
+TXN-00334,Baguio,Vegetables,Debit Card,Regular,John,Paid,17,625,7736,2025-07-01,2025-03-06
+TXN-00335,Batangas,Vegetables,Cash,Member,John,Pending,4,908,17962,2025-11-30,2025-05-12
+TXN-00336,Cebu,Meat,Cash,Member,Anna,Paid,10,394,10365,2025-07-24,2025-01-10
+TXN-00337,Manila,Vegetables,Debit Card,Regular,Claire,Pending,11,318,9805,2025-12-27,2025-07-23
+TXN-00338,Batangas,Beverages,GCash,Regular,John,Paid,6,889,14398,2025-07-18,2025-10-26
+TXN-00339,Baguio,Beverages,Credit Card,Member,Sofia,Paid,6,745,18680,2025-11-28,2025-06-24
+TXN-00340,Batangas,Meat,Credit Card,Member,Kevin,Paid,9,822,9803,2025-06-14,2025-03-15
+TXN-00341,Manila,Meat,Cash,Regular,Mark,Paid,15,317,13436,2025-08-30,2025-03-26
+TXN-00342,Batangas,Dairy,Credit Card,Regular,Mark,Paid,2,218,8266,2025-05-10,2025-03-01
+TXN-00343,Davao,Meat,GCash,Regular,John,Paid,4,820,16216,2025-08-15,2025-01-22
+TXN-00344,Batangas,Frozen Goods,Credit Card,Regular,Mark,Paid,5,788,6150,2025-05-02,2025-06-07
+TXN-00345,Cebu,Vegetables,Cash,Regular,Mark,Paid,17,82,11284,2025-02-13,2025-11-16
+TXN-00346,Cebu,Meat,Cash,Regular,Anna,Paid,8,426,12812,2025-07-15,2025-11-26
+TXN-00347,Davao,Snacks,GCash,Regular,Sofia,Paid,8,263,8584,2025-12-24,2025-03-03
+TXN-00348,Manila,Dairy,GCash,Member,Sofia,Paid,12,611,2693,2025-07-23,2025-03-06
+TXN-00349,Cebu,Snacks,Credit Card,Regular,Anna,Paid,8,489,10415,2025-11-14,2025-11-22
+TXN-00350,Baguio,Beverages,Credit Card,Regular,Anna,Pending,19,541,15300,2025-09-14,2025-06-18
+TXN-00351,Cebu,Vegetables,Cash,Member,Mark,Paid,3,442,9207,2025-01-17,2025-07-23
+TXN-00352,Cebu,Meat,GCash,Regular,Claire,Pending,18,538,3969,2025-09-29,2025-05-10
+TXN-00353,Manila,Snacks,GCash,Regular,Kevin,Paid,19,771,15547,2025-01-09,2025-09-03
+TXN-00354,Batangas,Vegetables,GCash,Member,Kevin,Paid,19,995,8071,2025-09-06,2025-04-17
+TXN-00355,Cebu,Beverages,Credit Card,Regular,Mark,Paid,15,78,3089,2025-07-20,2025-11-18
+TXN-00356,Davao,Frozen Goods,GCash,Member,Kevin,Paid,6,88,5440,2025-02-28,2025-05-03
+TXN-00357,Batangas,Dairy,Cash,Member,Anna,Paid,16,908,9743,2025-05-20,2025-11-15
+TXN-00358,Baguio,Vegetables,Cash,Member,Sofia,Paid,8,661,3923,2025-04-29,2025-07-02
+TXN-00359,Manila,Vegetables,Credit Card,Member,Kevin,Paid,16,222,13554,2025-02-10,2025-04-14
+TXN-00360,Baguio,Frozen Goods,Debit Card,Regular,Mark,Paid,18,66,4032,2025-11-18,2025-11-13
+TXN-00361,Batangas,Vegetables,Credit Card,Member,Claire,Paid,16,105,10320,2025-11-27,2025-10-30
+TXN-00362,Batangas,Beverages,Debit Card,Member,Mark,Paid,11,275,8654,2025-09-24,2025-09-19
+TXN-00363,Batangas,Beverages,GCash,Regular,John,Paid,7,607,2529,2025-01-08,2025-04-24
+TXN-00364,Baguio,Frozen Goods,Credit Card,Member,Mark,Refunded,17,116,7544,2025-07-02,2025-03-12
+TXN-00365,Batangas,Dairy,Cash,Member,Anna,Paid,17,246,10610,2025-05-14,2025-06-10
+TXN-00366,Baguio,Meat,GCash,Member,Sofia,Paid,12,703,11377,2025-06-30,2025-08-29
+TXN-00367,Batangas,Snacks,Cash,Member,Sofia,Paid,13,884,10637,2025-12-21,2025-01-12
+TXN-00368,Davao,Meat,GCash,Regular,Kevin,Paid,10,72,7247,2025-03-13,2025-05-19
+TXN-00369,Batangas,Vegetables,Credit Card,Member,Anna,Paid,7,655,7731,2025-04-23,2025-06-17
+TXN-00370,Baguio,Snacks,Debit Card,Regular,John,Paid,14,803,3698,2025-04-17,2025-09-05
+TXN-00371,Cebu,Frozen Goods,GCash,Regular,Anna,Paid,1,286,4429,2025-10-17,2025-12-21
+TXN-00372,Batangas,Frozen Goods,Debit Card,Member,Mark,Paid,17,968,6818,2025-11-09,2025-02-01
+TXN-00373,Cebu,Dairy,GCash,Member,Anna,Pending,4,972,10023,2025-04-27,2025-01-13
+TXN-00374,Davao,Snacks,Cash,Member,Anna,Pending,5,615,13882,2025-04-30,2025-09-01
+TXN-00375,Manila,Beverages,Cash,Member,John,Paid,7,187,16576,2025-05-27,2025-04-19
+TXN-00376,Davao,Snacks,GCash,Regular,Mark,Paid,10,522,151,2025-11-23,2025-12-03
+TXN-00377,Batangas,Vegetables,Debit Card,Regular,Claire,Paid,17,894,16802,2025-07-29,2025-11-20
+TXN-00378,Cebu,Beverages,Credit Card,Regular,Claire,Paid,7,833,10284,2025-10-23,2025-07-14
+TXN-00379,Cebu,Frozen Goods,Credit Card,Member,Sofia,Paid,1,602,12568,2025-04-13,2025-11-05
+TXN-00380,Baguio,Snacks,Cash,Regular,Kevin,Paid,7,659,15579,2025-05-04,2025-05-14
+TXN-00381,Cebu,Meat,Credit Card,Member,Anna,Pending,11,744,7310,2025-09-02,2025-10-09
+TXN-00382,Baguio,Dairy,Cash,Member,Sofia,Paid,9,689,13034,2025-12-22,2025-10-19
+TXN-00383,Manila,Meat,Credit Card,Member,John,Paid,12,278,4056,2025-07-28,2025-06-13
+TXN-00384,Batangas,Dairy,GCash,Member,Claire,Paid,3,366,6157,2025-11-10,2025-10-06
+TXN-00385,Baguio,Vegetables,Cash,Member,Anna,Paid,4,647,11310,2025-04-19,2025-07-23
+TXN-00386,Manila,Meat,Cash,Regular,John,Paid,4,817,14690,2025-12-14,2025-04-07
+TXN-00387,Cebu,Snacks,GCash,Regular,Kevin,Pending,13,770,13964,2025-02-19,2025-08-12
+TXN-00388,Cebu,Snacks,Cash,Member,John,Paid,19,776,1625,2025-04-15,2025-08-26
+TXN-00389,Manila,Meat,Credit Card,Regular,Anna,Paid,10,935,13377,2025-01-27,2025-04-28
+TXN-00390,Cebu,Snacks,Credit Card,Member,Kevin,Paid,5,661,7143,2025-10-15,2025-07-12
+TXN-00391,Manila,Vegetables,Cash,Member,John,Paid,7,610,17762,2025-09-14,2025-10-04
+TXN-00392,Baguio,Beverages,Credit Card,Member,Kevin,Paid,16,250,8805,2025-09-30,2025-04-17
+TXN-00393,Baguio,Vegetables,Debit Card,Regular,Anna,Paid,1,997,6225,2025-05-17,2025-01-05
+TXN-00394,Manila,Dairy,Cash,Member,Anna,Paid,12,307,7974,2025-12-06,2025-01-19
+TXN-00395,Baguio,Vegetables,GCash,Member,Kevin,Refunded,2,529,12629,2025-10-28,2025-11-04
+TXN-00396,Baguio,Dairy,Debit Card,Regular,Mark,Paid,7,937,15055,2025-11-18,2025-01-21
+TXN-00397,Baguio,Snacks,Cash,Regular,Sofia,Paid,11,227,2600,2025-02-01,2025-05-03
+TXN-00398,Davao,Beverages,GCash,Regular,John,Paid,13,806,3564,2025-02-14,2025-05-18
+TXN-00399,Batangas,Snacks,Credit Card,Member,John,Paid,2,172,18743,2025-09-22,2025-03-22
+TXN-00400,Cebu,Frozen Goods,GCash,Member,Mark,Paid,7,391,16054,2025-01-30,2025-06-04
+TXN-00401,Davao,Snacks,Debit Card,Regular,Mark,Paid,15,220,19143,2025-03-25,2025-12-25
+TXN-00402,Baguio,Dairy,Credit Card,Member,Mark,Paid,11,894,355,2025-06-15,2025-01-26
+TXN-00403,Manila,Snacks,Cash,Regular,Claire,Paid,2,697,1602,2025-11-12,2025-06-19
+TXN-00404,Baguio,Snacks,Credit Card,Regular,Claire,Paid,7,108,4756,2025-01-01,2025-03-01
+TXN-00405,Batangas,Beverages,Cash,Member,Kevin,Refunded,4,754,10402,2025-09-06,2025-10-29
+TXN-00406,Baguio,Snacks,Cash,Member,Claire,Paid,11,514,5530,2025-09-18,2025-02-11
+TXN-00407,Manila,Beverages,GCash,Regular,Anna,Paid,2,829,8698,2025-03-04,2025-02-08
+TXN-00408,Batangas,Meat,GCash,Regular,Kevin,Paid,16,309,19660,2025-06-13,2025-04-28
+TXN-00409,Baguio,Frozen Goods,GCash,Regular,John,Refunded,7,422,16076,2025-11-17,2025-10-03
+TXN-00410,Batangas,Beverages,Debit Card,Regular,Sofia,Paid,13,144,1960,2025-11-30,2025-09-28
+TXN-00411,Cebu,Dairy,Debit Card,Member,Anna,Paid,5,174,6258,2025-07-20,2025-05-08
+TXN-00412,Cebu,Meat,GCash,Regular,John,Paid,17,90,5906,2025-08-10,2025-01-04
+TXN-00413,Baguio,Beverages,Debit Card,Regular,John,Paid,12,940,17206,2025-06-01,2025-10-21
+TXN-00414,Batangas,Beverages,Credit Card,Regular,Kevin,Paid,19,303,9574,2025-05-12,2026-01-09
+TXN-00415,Manila,Frozen Goods,Credit Card,Member,Mark,Paid,7,56,17097,2025-04-24,2025-01-17
+TXN-00416,Baguio,Dairy,Debit Card,Member,Mark,Paid,6,520,19815,2025-08-05,2025-09-23
+TXN-00417,Cebu,Vegetables,Debit Card,Regular,Anna,Paid,8,777,5890,2025-07-15,2025-08-28
+TXN-00418,Cebu,Vegetables,Credit Card,Member,Mark,Paid,13,560,19600,2025-10-08,2025-09-21
+TXN-00419,Baguio,Beverages,Cash,Member,John,Paid,5,630,10270,2025-07-21,2025-05-15
+TXN-00420,Batangas,Snacks,Credit Card,Member,Mark,Paid,2,118,9104,2025-05-15,2025-08-02
+TXN-00421,Cebu,Dairy,Credit Card,Regular,Claire,Paid,9,130,10078,2025-08-22,2025-01-16
+TXN-00422,Batangas,Meat,Debit Card,Regular,Mark,Pending,11,591,16814,2025-05-21,2025-11-25
+TXN-00423,Cebu,Snacks,Credit Card,Member,John,Pending,6,634,18696,2025-07-15,2025-12-27
+TXN-00424,Cebu,Snacks,Debit Card,Regular,Kevin,Refunded,7,311,7332,2025-02-12,2025-05-10
+TXN-00425,Davao,Dairy,Debit Card,Regular,Anna,Paid,7,138,12774,2025-02-26,2025-12-19
+TXN-00426,Cebu,Beverages,GCash,Member,Sofia,Paid,19,964,16152,2025-05-22,2025-05-03
+TXN-00427,Manila,Beverages,Credit Card,Member,Mark,Paid,6,257,15874,2025-07-29,2025-08-30
+TXN-00428,Baguio,Beverages,Cash,Regular,John,Paid,11,262,6013,2025-03-13,2025-04-26
+TXN-00429,Baguio,Beverages,GCash,Member,Sofia,Paid,11,883,14202,2025-08-12,2025-07-17
+TXN-00430,Batangas,Vegetables,Debit Card,Regular,Sofia,Paid,7,315,15489,2025-01-27,2025-08-11
+TXN-00431,Cebu,Beverages,Debit Card,Regular,Claire,Paid,2,961,10667,2025-05-08,2025-08-03
+TXN-00432,Manila,Vegetables,Cash,Member,Sofia,Paid,19,342,5711,2025-04-16,2025-03-22
+TXN-00433,Batangas,Vegetables,Debit Card,Regular,Kevin,Paid,4,256,9532,2025-06-14,2025-09-21
+TXN-00434,Davao,Beverages,Credit Card,Regular,John,Pending,6,382,419,2025-08-03,2025-05-16
+TXN-00435,Batangas,Frozen Goods,GCash,Member,John,Paid,17,126,12786,2025-03-12,2025-11-03
+TXN-00436,Batangas,Meat,Debit Card,Member,Mark,Paid,5,337,4891,2025-07-23,2025-08-31
+TXN-00437,Cebu,Snacks,Debit Card,Member,Mark,Pending,7,96,429,2025-06-02,2025-10-31
+TXN-00438,Davao,Vegetables,Cash,Regular,Mark,Paid,9,671,8951,2025-03-08,2025-09-28
+TXN-00439,Batangas,Dairy,Credit Card,Member,Kevin,Paid,1,249,11410,2025-03-31,2025-10-15
+TXN-00440,Manila,Dairy,Debit Card,Member,Sofia,Paid,1,476,10264,2025-09-17,2025-02-20
+TXN-00441,Manila,Meat,Cash,Member,Sofia,Paid,19,259,18277,2025-12-28,2025-07-09
+TXN-00442,Baguio,Dairy,Debit Card,Member,Claire,Refunded,6,937,5803,2025-08-16,2025-10-25
+TXN-00443,Davao,Frozen Goods,Cash,Regular,Kevin,Paid,18,469,10749,2025-03-20,2025-01-15
+TXN-00444,Davao,Dairy,Cash,Regular,Mark,Paid,10,203,12772,2025-04-06,2025-08-21
+TXN-00445,Baguio,Snacks,Credit Card,Member,Anna,Paid,11,571,4255,2025-12-15,2025-09-19
+TXN-00446,Batangas,Snacks,Debit Card,Regular,Claire,Paid,1,464,2711,2025-11-26,2025-07-12
+TXN-00447,Davao,Vegetables,Credit Card,Member,Anna,Pending,1,402,19077,2025-09-03,2025-07-23
+TXN-00448,Manila,Beverages,Cash,Member,Sofia,Paid,13,206,16579,2025-09-29,2025-09-19
+TXN-00449,Manila,Frozen Goods,GCash,Regular,Claire,Paid,5,310,9280,2025-06-06,2025-04-24
+TXN-00450,Cebu,Vegetables,Debit Card,Regular,Claire,Paid,1,126,9404,2025-04-26,2026-01-10
+TXN-00451,Davao,Frozen Goods,GCash,Member,John,Paid,3,818,14710,2025-01-18,2025-12-19
+TXN-00452,Batangas,Beverages,Debit Card,Member,Sofia,Pending,18,537,8537,2025-06-21,2025-02-06
+TXN-00453,Baguio,Dairy,Credit Card,Regular,Sofia,Paid,9,180,10450,2025-01-16,2025-03-21
+TXN-00454,Baguio,Dairy,Credit Card,Member,Kevin,Paid,14,628,12621,2025-08-28,2025-10-03
+TXN-00455,Batangas,Beverages,Credit Card,Regular,Claire,Paid,17,504,19833,2025-02-25,2025-10-06
+TXN-00456,Cebu,Vegetables,Credit Card,Member,Sofia,Paid,14,789,6660,2025-03-20,2025-06-12
+TXN-00457,Baguio,Beverages,Credit Card,Member,Claire,Paid,4,212,5347,2025-04-13,2025-11-09
+TXN-00458,Davao,Meat,GCash,Regular,Kevin,Refunded,5,64,4177,2025-10-11,2025-01-18
+TXN-00459,Cebu,Snacks,Credit Card,Regular,Kevin,Paid,17,281,10958,2025-07-12,2025-07-24
+TXN-00460,Davao,Vegetables,Cash,Regular,John,Refunded,2,244,11491,2025-01-05,2025-01-18
+TXN-00461,Manila,Frozen Goods,Cash,Regular,Claire,Paid,5,910,11046,2025-04-16,2025-07-22
+TXN-00462,Cebu,Meat,GCash,Regular,Sofia,Paid,4,591,15286,2025-10-05,2025-07-30
+TXN-00463,Baguio,Vegetables,Debit Card,Regular,Sofia,Paid,4,408,1517,2025-04-10,2025-03-20
+TXN-00464,Cebu,Beverages,Cash,Regular,Claire,Paid,6,899,16594,2025-08-26,2025-02-26
+TXN-00465,Cebu,Beverages,Debit Card,Member,Claire,Pending,13,380,9054,2025-09-26,2025-03-22
+TXN-00466,Cebu,Beverages,GCash,Member,Claire,Paid,5,476,13691,2025-11-17,2025-11-03
+TXN-00467,Cebu,Beverages,Debit Card,Member,Mark,Paid,7,546,7491,2025-03-27,2025-02-28
+TXN-00468,Davao,Frozen Goods,Debit Card,Regular,Sofia,Paid,1,877,11464,2025-11-16,2025-01-19
+TXN-00469,Manila,Meat,Debit Card,Regular,Kevin,Paid,14,535,10471,2025-02-01,2025-07-28
+TXN-00470,Batangas,Dairy,Debit Card,Regular,Sofia,Paid,4,857,2604,2025-12-02,2025-05-16
+TXN-00471,Cebu,Snacks,GCash,Member,Mark,Paid,17,498,5339,2025-02-20,2025-11-29
+TXN-00472,Baguio,Frozen Goods,Cash,Regular,Claire,Paid,14,462,16776,2025-03-20,2025-01-11
+TXN-00473,Cebu,Frozen Goods,Credit Card,Regular,John,Paid,16,379,18218,2025-07-05,2025-03-11
+TXN-00474,Baguio,Dairy,Debit Card,Member,Claire,Paid,14,781,5220,2025-06-23,2025-12-08
+TXN-00475,Davao,Dairy,Cash,Regular,Claire,Paid,16,938,6493,2025-04-16,2025-03-25
+TXN-00476,Baguio,Snacks,Cash,Member,Mark,Paid,8,196,2296,2025-03-04,2025-04-20
+TXN-00477,Batangas,Snacks,GCash,Member,Sofia,Paid,3,308,3566,2025-03-17,2025-02-14
+TXN-00478,Manila,Dairy,Cash,Regular,Claire,Pending,19,341,2006,2025-11-12,2025-05-13
+TXN-00479,Baguio,Beverages,GCash,Regular,Sofia,Paid,1,860,18205,2025-11-17,2025-01-19
+TXN-00480,Baguio,Frozen Goods,Debit Card,Regular,Anna,Paid,2,192,11983,2025-03-22,2025-04-04
+TXN-00481,Manila,Vegetables,Debit Card,Member,Kevin,Paid,15,986,15537,2025-12-27,2025-10-22
+TXN-00482,Batangas,Snacks,Credit Card,Member,Sofia,Paid,10,796,14597,2025-05-08,2025-05-29
+TXN-00483,Cebu,Snacks,Credit Card,Member,John,Paid,18,676,1916,2025-07-02,2025-06-22
+TXN-00484,Baguio,Dairy,Credit Card,Regular,Kevin,Paid,14,414,10813,2025-08-31,2025-02-21
+TXN-00485,Manila,Meat,Cash,Regular,John,Paid,17,139,3949,2025-07-04,2025-01-20
+TXN-00486,Davao,Vegetables,Debit Card,Regular,Claire,Paid,13,769,6949,2025-08-08,2025-05-01
+TXN-00487,Manila,Vegetables,GCash,Regular,Kevin,Paid,1,213,1158,2025-03-12,2025-11-21
+TXN-00488,Davao,Snacks,Credit Card,Member,Sofia,Refunded,5,530,11830,2025-12-08,2025-08-14
+TXN-00489,Batangas,Beverages,GCash,Member,Kevin,Refunded,13,133,18806,2025-06-03,2025-03-08
+TXN-00490,Cebu,Meat,GCash,Member,Claire,Paid,14,126,17432,2025-09-02,2025-05-22
+TXN-00491,Manila,Vegetables,Credit Card,Member,Mark,Paid,3,722,4459,2025-05-20,2025-07-09
+TXN-00492,Baguio,Snacks,Debit Card,Regular,John,Pending,15,566,12909,2025-03-12,2025-06-08
+TXN-00493,Batangas,Vegetables,Credit Card,Regular,Claire,Paid,19,534,5760,2025-02-15,2025-04-09
+TXN-00494,Manila,Meat,GCash,Regular,Mark,Refunded,17,639,7354,2025-02-16,2025-06-08
+TXN-00495,Baguio,Meat,Credit Card,Member,Kevin,Paid,3,652,12922,2025-03-20,2025-09-04
+TXN-00496,Manila,Frozen Goods,GCash,Member,Kevin,Pending,16,648,2193,2025-05-29,2025-12-11
+TXN-00497,Davao,Dairy,GCash,Regular,Claire,Paid,14,831,11830,2025-05-10,2025-08-25
+TXN-00498,Manila,Dairy,Credit Card,Regular,Sofia,Pending,12,153,18047,2025-05-07,2025-02-03
+TXN-00499,Manila,Snacks,Cash,Member,Kevin,Paid,12,501,8317,2025-12-31,2025-12-28
+TXN-00500,Manila,Meat,Credit Card,Regular,Sofia,Paid,11,536,16658,2025-04-29,2025-08-30
+TXN-00501,Batangas,Frozen Goods,Cash,Member,Sofia,Pending,17,388,17818,2025-12-23,2025-11-27
+TXN-00502,Manila,Frozen Goods,GCash,Member,Sofia,Paid,8,736,16805,2025-09-19,2025-12-05
+TXN-00503,Baguio,Vegetables,GCash,Member,Anna,Paid,17,615,12442,2025-09-01,2025-10-03
+TXN-00504,Davao,Vegetables,Cash,Regular,Mark,Paid,11,949,12339,2025-04-13,2025-03-13
+TXN-00505,Davao,Frozen Goods,GCash,Regular,Mark,Paid,2,527,13954,2025-02-06,2025-11-10
+TXN-00506,Manila,Vegetables,Cash,Member,Kevin,Pending,10,772,13997,2025-05-22,2025-08-05
+TXN-00507,Batangas,Meat,Cash,Regular,Kevin,Paid,10,656,11519,2025-02-06,2025-03-21
+TXN-00508,Batangas,Beverages,GCash,Member,Sofia,Paid,11,272,10164,2025-01-08,2025-06-19
+TXN-00509,Baguio,Meat,Debit Card,Member,Anna,Paid,6,58,15103,2025-08-19,2025-10-26
+TXN-00510,Manila,Frozen Goods,Cash,Member,Sofia,Paid,4,102,10359,2025-11-29,2025-06-30
+TXN-00511,Davao,Frozen Goods,Credit Card,Member,Anna,Paid,12,126,5774,2025-10-23,2025-04-27
+TXN-00512,Batangas,Meat,Credit Card,Regular,Sofia,Paid,11,767,5102,2025-04-17,2025-09-18
+TXN-00513,Manila,Vegetables,GCash,Member,John,Paid,13,552,1010,2025-12-14,2025-09-18
+TXN-00514,Batangas,Vegetables,Debit Card,Member,John,Pending,5,365,1049,2025-01-18,2025-01-06
+TXN-00515,Batangas,Dairy,GCash,Regular,Claire,Paid,6,863,18998,2025-11-09,2025-10-25
+TXN-00516,Davao,Frozen Goods,Debit Card,Member,Sofia,Paid,1,871,11623,2025-03-24,2025-04-19
+TXN-00517,Cebu,Snacks,Cash,Member,Kevin,Pending,6,891,11321,2025-10-15,2025-12-10
+TXN-00518,Baguio,Dairy,Cash,Regular,Mark,Paid,18,673,16584,2025-07-13,2025-12-27
+TXN-00519,Baguio,Vegetables,Cash,Regular,Claire,Refunded,9,912,4746,2025-08-03,2025-04-28
+TXN-00520,Davao,Meat,Cash,Regular,Kevin,Paid,15,214,7045,2025-10-08,2025-12-24
+TXN-00521,Batangas,Vegetables,Credit Card,Member,John,Refunded,8,328,2500,2025-08-08,2025-11-28
+TXN-00522,Manila,Meat,Credit Card,Regular,Sofia,Paid,19,76,11663,2025-10-16,2025-11-28
+TXN-00523,Batangas,Dairy,GCash,Regular,Claire,Pending,16,119,18827,2025-12-10,2025-01-14
+TXN-00524,Davao,Frozen Goods,Debit Card,Member,Sofia,Paid,6,267,452,2025-07-13,2025-05-23
+TXN-00525,Baguio,Vegetables,Cash,Member,John,Paid,6,414,19439,2025-06-07,2025-07-08
+TXN-00526,Batangas,Meat,Cash,Member,Claire,Paid,3,750,15589,2025-04-14,2025-10-09
+TXN-00527,Baguio,Frozen Goods,Debit Card,Member,John,Paid,10,894,1118,2025-02-03,2025-04-26
+TXN-00528,Manila,Snacks,Debit Card,Member,Anna,Paid,1,996,17663,2025-04-12,2025-08-25
+TXN-00529,Baguio,Meat,GCash,Regular,John,Paid,14,355,5293,2025-05-07,2025-12-05
+TXN-00530,Baguio,Dairy,Debit Card,Regular,Sofia,Paid,4,173,15801,2025-08-02,2025-01-11
+TXN-00531,Cebu,Snacks,Cash,Regular,Mark,Paid,12,68,3636,2025-11-21,2025-07-19
+TXN-00532,Cebu,Snacks,Cash,Member,John,Paid,6,306,15549,2025-10-23,2025-09-10
+TXN-00533,Cebu,Beverages,Cash,Member,Kevin,Paid,11,345,11942,2025-06-28,2025-02-20
+TXN-00534,Baguio,Vegetables,Cash,Member,Mark,Paid,12,977,18986,2025-03-21,2025-05-23
+TXN-00535,Davao,Meat,Cash,Regular,Anna,Paid,10,71,3919,2025-05-21,2025-09-29
+TXN-00536,Baguio,Snacks,GCash,Regular,Claire,Paid,18,929,17463,2025-01-31,2025-01-17
+TXN-00537,Davao,Beverages,Cash,Member,Claire,Paid,7,499,1076,2025-03-04,2025-01-03
+TXN-00538,Davao,Dairy,GCash,Regular,Mark,Paid,7,601,18764,2025-02-17,2025-06-08
+TXN-00539,Cebu,Frozen Goods,Cash,Member,Claire,Paid,11,599,5997,2025-03-28,2025-01-31
+TXN-00540,Batangas,Meat,Credit Card,Regular,John,Refunded,4,97,16057,2025-10-31,2025-03-24
+TXN-00541,Manila,Snacks,Credit Card,Regular,Mark,Paid,1,744,15459,2025-03-02,2025-02-01
+TXN-00542,Cebu,Vegetables,Credit Card,Regular,Sofia,Paid,13,636,13340,2025-11-30,2025-08-25
+TXN-00543,Cebu,Beverages,Credit Card,Member,John,Paid,18,770,207,2025-10-01,2025-11-30
+TXN-00544,Batangas,Snacks,GCash,Regular,John,Paid,9,232,15624,2025-10-11,2025-05-29
+TXN-00545,Manila,Vegetables,GCash,Regular,John,Paid,9,484,1726,2025-03-21,2025-06-27
+TXN-00546,Baguio,Snacks,Debit Card,Member,Sofia,Paid,9,156,6329,2025-06-29,2026-01-06
+TXN-00547,Baguio,Meat,Cash,Regular,Anna,Paid,10,237,6977,2025-09-29,2025-02-05
+TXN-00548,Cebu,Meat,Credit Card,Member,Kevin,Paid,2,825,974,2025-03-18,2025-01-24
+TXN-00549,Manila,Meat,GCash,Member,Claire,Paid,6,135,5643,2025-08-09,2025-04-17
+TXN-00550,Cebu,Dairy,Cash,Member,Mark,Paid,15,885,3909,2025-10-09,2025-04-08
+TXN-00551,Davao,Dairy,Cash,Member,Anna,Paid,3,892,10703,2025-01-28,2025-08-19
+TXN-00552,Cebu,Beverages,GCash,Member,Mark,Paid,11,505,2207,2025-12-27,2025-08-16
+TXN-00553,Cebu,Meat,Credit Card,Regular,Claire,Pending,6,186,11845,2025-03-18,2026-01-07
+TXN-00554,Baguio,Vegetables,Debit Card,Member,Sofia,Paid,3,907,9565,2025-06-13,2025-04-11
+TXN-00555,Baguio,Snacks,Cash,Member,John,Paid,11,947,659,2025-01-09,2025-02-25
+TXN-00556,Baguio,Frozen Goods,Debit Card,Member,John,Pending,15,385,8408,2025-06-24,2025-07-15
+TXN-00557,Davao,Vegetables,Credit Card,Member,Sofia,Paid,13,656,15350,2025-11-03,2025-01-09
+TXN-00558,Baguio,Dairy,Credit Card,Regular,Anna,Paid,10,887,13355,2025-03-17,2025-11-12
+TXN-00559,Manila,Dairy,Debit Card,Member,Anna,Paid,6,806,3146,2025-09-02,2025-05-09
+TXN-00560,Batangas,Vegetables,Credit Card,Regular,Mark,Refunded,15,518,13956,2025-05-02,2025-02-02
+TXN-00561,Manila,Dairy,Cash,Member,Sofia,Paid,18,651,16527,2025-07-04,2025-04-04
+TXN-00562,Manila,Meat,Debit Card,Regular,Anna,Paid,18,620,608,2025-02-01,2025-01-08
+TXN-00563,Baguio,Beverages,Credit Card,Member,Sofia,Paid,7,452,6207,2025-09-07,2025-09-16
+TXN-00564,Batangas,Snacks,Debit Card,Member,Claire,Pending,15,589,13576,2025-02-26,2025-12-08
+TXN-00565,Batangas,Beverages,Cash,Regular,John,Paid,18,121,3539,2025-11-06,2025-08-09
+TXN-00566,Batangas,Snacks,Credit Card,Member,John,Paid,18,831,13236,2025-05-24,2025-08-29
+TXN-00567,Davao,Snacks,Cash,Regular,John,Refunded,9,73,14267,2025-11-14,2025-04-17
+TXN-00568,Baguio,Beverages,Credit Card,Member,Sofia,Paid,2,673,17400,2025-03-25,2025-02-06
+TXN-00569,Batangas,Vegetables,GCash,Regular,Sofia,Paid,8,861,17282,2025-02-25,2025-02-15
+TXN-00570,Davao,Snacks,Credit Card,Member,Mark,Paid,2,534,5071,2025-10-06,2025-10-26
+TXN-00571,Cebu,Beverages,Debit Card,Member,John,Paid,11,105,18244,2025-09-30,2025-11-06
+TXN-00572,Cebu,Snacks,Credit Card,Regular,Mark,Refunded,7,272,19759,2025-06-15,2026-01-02
+TXN-00573,Davao,Frozen Goods,Cash,Member,John,Paid,6,681,15983,2025-06-07,2025-01-10
+TXN-00574,Davao,Vegetables,Cash,Member,Mark,Refunded,10,228,918,2025-09-06,2025-03-29
+TXN-00575,Baguio,Meat,Credit Card,Member,Mark,Paid,5,849,10460,2025-07-05,2026-01-06
+TXN-00576,Baguio,Snacks,Debit Card,Member,Claire,Paid,11,483,12027,2025-03-19,2025-11-28
+TXN-00577,Cebu,Frozen Goods,GCash,Member,Mark,Pending,1,986,16123,2025-01-22,2025-06-27
+TXN-00578,Batangas,Meat,Debit Card,Member,Sofia,Paid,2,499,3165,2025-04-18,2025-05-11
+TXN-00579,Cebu,Meat,GCash,Regular,Mark,Paid,1,842,3359,2025-09-30,2025-07-15
+TXN-00580,Batangas,Snacks,Cash,Regular,John,Paid,19,933,17390,2025-09-09,2025-01-12
+TXN-00581,Batangas,Beverages,Debit Card,Regular,Mark,Refunded,2,541,12400,2025-01-15,2025-11-03
+TXN-00582,Baguio,Snacks,GCash,Member,Anna,Paid,4,238,702,2025-10-31,2025-05-03
+TXN-00583,Manila,Frozen Goods,Credit Card,Regular,Kevin,Paid,12,627,4395,2025-06-09,2025-08-24
+TXN-00584,Manila,Meat,Cash,Member,John,Paid,18,859,10083,2025-07-24,2025-11-28
+TXN-00585,Davao,Snacks,Credit Card,Member,Anna,Paid,1,469,3627,2025-04-23,2025-02-01
+TXN-00586,Baguio,Beverages,Cash,Member,John,Paid,1,298,1911,2025-06-17,2025-12-15
+TXN-00587,Batangas,Snacks,Debit Card,Member,Sofia,Paid,14,637,12203,2025-12-19,2025-08-13
+TXN-00588,Manila,Vegetables,Debit Card,Regular,Kevin,Paid,4,698,9132,2025-09-10,2025-06-03
+TXN-00589,Batangas,Beverages,Cash,Member,Kevin,Paid,5,213,12977,2025-07-05,2025-08-01
+TXN-00590,Manila,Frozen Goods,Cash,Regular,Sofia,Paid,11,794,8063,2025-12-13,2025-04-03
+TXN-00591,Manila,Meat,Cash,Member,Kevin,Pending,13,304,15324,2025-08-15,2025-11-28
+TXN-00592,Manila,Snacks,Debit Card,Regular,Sofia,Paid,16,525,9016,2025-01-16,2025-12-15
+TXN-00593,Baguio,Beverages,GCash,Regular,Anna,Pending,13,855,6866,2025-06-05,2025-05-10
+TXN-00594,Cebu,Vegetables,Credit Card,Regular,Claire,Paid,2,466,17286,2025-12-20,2025-07-17
+TXN-00595,Batangas,Beverages,Credit Card,Regular,John,Paid,16,219,19066,2025-04-21,2025-02-12
+TXN-00596,Baguio,Dairy,Debit Card,Regular,Sofia,Refunded,6,366,1765,2025-01-01,2026-01-02
+TXN-00597,Baguio,Vegetables,Credit Card,Regular,John,Paid,14,223,16032,2025-02-10,2025-08-17
+TXN-00598,Baguio,Frozen Goods,Cash,Member,Anna,Paid,1,519,7075,2025-02-17,2025-07-14
+TXN-00599,Baguio,Meat,GCash,Regular,Claire,Pending,17,394,2652,2025-04-18,2025-01-19
+TXN-00600,Baguio,Frozen Goods,Credit Card,Member,Anna,Paid,11,494,13319,2025-06-10,2025-11-30
+TXN-00601,Davao,Snacks,GCash,Regular,Kevin,Paid,19,67,14374,2025-06-10,2025-09-01
+TXN-00602,Batangas,Beverages,Cash,Member,John,Paid,3,119,12712,2025-12-25,2025-10-04
+TXN-00603,Baguio,Dairy,Credit Card,Regular,Claire,Paid,11,387,2908,2025-05-08,2025-05-08
+TXN-00604,Batangas,Vegetables,Debit Card,Regular,Kevin,Paid,5,677,11190,2025-07-29,2025-03-17
+TXN-00605,Davao,Vegetables,GCash,Member,Claire,Paid,17,641,12360,2025-05-31,2025-03-04
+TXN-00606,Davao,Beverages,Cash,Regular,Kevin,Paid,7,576,15395,2025-09-12,2025-10-16
+TXN-00607,Batangas,Dairy,GCash,Regular,Anna,Paid,10,737,14937,2025-08-06,2025-07-06
+TXN-00608,Manila,Beverages,Credit Card,Regular,Sofia,Paid,11,505,14769,2025-01-30,2025-06-28
+TXN-00609,Cebu,Snacks,Credit Card,Member,John,Paid,3,318,10623,2025-02-14,2025-06-16
+TXN-00610,Manila,Frozen Goods,Debit Card,Regular,Mark,Paid,10,680,12862,2025-03-21,2025-07-03
+TXN-00611,Manila,Vegetables,Cash,Member,Mark,Paid,10,860,13869,2025-02-08,2025-01-29
+TXN-00612,Manila,Snacks,Cash,Regular,Anna,Paid,14,237,13831,2025-08-28,2025-11-27
+TXN-00613,Baguio,Frozen Goods,Debit Card,Regular,John,Paid,12,618,11977,2025-02-14,2025-09-05
+TXN-00614,Davao,Snacks,Debit Card,Member,John,Paid,15,760,2556,2025-03-19,2025-12-04
+TXN-00615,Manila,Dairy,Cash,Regular,Anna,Paid,10,578,5523,2025-12-03,2025-01-23
+TXN-00616,Davao,Vegetables,GCash,Regular,John,Refunded,10,483,14346,2025-12-15,2025-04-07
+TXN-00617,Batangas,Beverages,GCash,Member,Sofia,Paid,19,337,12946,2025-10-15,2025-05-03
+TXN-00618,Cebu,Beverages,Debit Card,Regular,Anna,Paid,1,967,4417,2025-10-07,2025-09-08
+TXN-00619,Batangas,Frozen Goods,GCash,Member,Sofia,Paid,10,616,18040,2025-04-26,2026-01-15
+TXN-00620,Batangas,Meat,Cash,Member,John,Paid,2,548,18689,2025-09-26,2025-11-05
+TXN-00621,Baguio,Dairy,Credit Card,Member,Anna,Refunded,17,490,12735,2025-12-01,2025-12-01
+TXN-00622,Cebu,Frozen Goods,Credit Card,Regular,John,Refunded,7,830,13570,2025-11-08,2025-11-23
+TXN-00623,Batangas,Meat,GCash,Member,Anna,Paid,7,352,13276,2025-02-22,2025-05-18
+TXN-00624,Batangas,Snacks,Debit Card,Member,John,Paid,9,136,9213,2025-03-09,2025-10-05
+TXN-00625,Cebu,Dairy,Debit Card,Regular,Sofia,Pending,2,879,13646,2025-07-01,2025-11-17
+TXN-00626,Cebu,Snacks,Debit Card,Member,Sofia,Pending,14,487,6905,2025-02-03,2025-11-29
+TXN-00627,Batangas,Vegetables,Debit Card,Regular,John,Paid,17,590,16888,2025-10-11,2025-03-03
+TXN-00628,Cebu,Dairy,Debit Card,Regular,Anna,Paid,1,71,18104,2025-11-02,2025-09-08
+TXN-00629,Batangas,Meat,GCash,Regular,Mark,Paid,9,882,19436,2025-09-06,2025-04-06
+TXN-00630,Batangas,Vegetables,Credit Card,Regular,Sofia,Pending,19,846,8180,2025-04-21,2025-10-24
+TXN-00631,Baguio,Beverages,Credit Card,Member,Sofia,Paid,4,609,3218,2025-04-04,2025-07-04
+TXN-00632,Manila,Meat,GCash,Member,Kevin,Paid,8,566,6730,2025-06-28,2025-09-18
+TXN-00633,Batangas,Frozen Goods,Debit Card,Member,Mark,Paid,13,811,665,2025-02-16,2025-10-15
+TXN-00634,Davao,Beverages,GCash,Member,John,Paid,4,724,15801,2025-10-09,2025-06-05
+TXN-00635,Manila,Beverages,Credit Card,Member,Anna,Paid,9,552,14959,2025-12-06,2025-07-06
+TXN-00636,Manila,Frozen Goods,Cash,Regular,Kevin,Pending,9,763,7770,2025-12-28,2025-03-11
+TXN-00637,Manila,Dairy,GCash,Member,John,Paid,18,516,19352,2025-04-02,2025-11-23
+TXN-00638,Baguio,Beverages,Debit Card,Member,Claire,Paid,12,150,9576,2025-07-31,2025-09-19
+TXN-00639,Batangas,Meat,Credit Card,Member,Sofia,Paid,10,632,8876,2025-03-16,2025-04-26
+TXN-00640,Baguio,Vegetables,Credit Card,Regular,Claire,Paid,11,991,15121,2025-07-21,2025-12-14
+TXN-00641,Batangas,Beverages,Credit Card,Regular,Sofia,Paid,7,724,4427,2025-10-24,2025-01-09
+TXN-00642,Baguio,Meat,Credit Card,Member,Sofia,Paid,9,734,15375,2025-11-04,2025-09-23
+TXN-00643,Baguio,Snacks,Debit Card,Regular,Claire,Paid,6,190,7714,2025-07-30,2025-09-29
+TXN-00644,Davao,Meat,Cash,Member,Claire,Paid,19,187,1345,2025-12-04,2025-09-07
+TXN-00645,Baguio,Vegetables,Credit Card,Member,John,Paid,16,627,8343,2025-05-14,2025-04-16
+TXN-00646,Cebu,Meat,GCash,Regular,Kevin,Paid,15,759,10455,2025-11-26,2025-09-21
+TXN-00647,Davao,Frozen Goods,Cash,Regular,Kevin,Pending,7,889,637,2025-03-07,2025-08-13
+TXN-00648,Baguio,Vegetables,Credit Card,Member,Claire,Pending,16,277,16024,2025-10-07,2025-11-25
+TXN-00649,Manila,Dairy,Cash,Member,John,Paid,5,330,16336,2025-01-28,2026-01-07
+TXN-00650,Cebu,Snacks,GCash,Regular,Kevin,Paid,16,733,17024,2025-04-27,2025-09-29
+TXN-00651,Cebu,Frozen Goods,Credit Card,Member,John,Pending,1,877,17298,2025-11-13,2025-06-15
+TXN-00652,Cebu,Dairy,GCash,Regular,John,Paid,19,480,1515,2025-11-21,2025-03-25
+TXN-00653,Davao,Meat,Debit Card,Member,Sofia,Refunded,5,89,11130,2025-04-24,2025-10-23
+TXN-00654,Baguio,Vegetables,Credit Card,Regular,Kevin,Pending,7,568,1752,2025-03-16,2025-05-15
+TXN-00655,Baguio,Snacks,Credit Card,Member,Kevin,Paid,19,735,10957,2025-07-21,2025-07-31
+TXN-00656,Manila,Frozen Goods,Credit Card,Member,Sofia,Paid,5,712,18840,2025-02-28,2025-11-10
+TXN-00657,Manila,Dairy,Credit Card,Regular,Claire,Pending,17,260,3910,2025-01-15,2025-04-03
+TXN-00658,Cebu,Dairy,Debit Card,Member,Sofia,Paid,8,351,16669,2025-08-19,2025-12-04
+TXN-00659,Manila,Snacks,Credit Card,Member,Kevin,Paid,1,135,1651,2025-04-15,2025-05-08
+TXN-00660,Davao,Meat,Cash,Regular,Kevin,Paid,2,446,13684,2025-06-14,2025-07-11
+TXN-00661,Baguio,Snacks,Credit Card,Member,Claire,Paid,15,302,861,2025-07-18,2025-06-09
+TXN-00662,Cebu,Dairy,Debit Card,Member,Sofia,Paid,18,582,12611,2025-12-20,2025-11-28
+TXN-00663,Manila,Beverages,Credit Card,Member,Anna,Paid,11,818,9571,2025-02-04,2025-12-02
+TXN-00664,Davao,Frozen Goods,Cash,Regular,Anna,Pending,10,940,12567,2025-06-11,2025-01-11
+TXN-00665,Davao,Snacks,Debit Card,Regular,Claire,Paid,4,964,6263,2025-09-02,2025-04-18
+TXN-00666,Manila,Dairy,Debit Card,Regular,Sofia,Paid,5,430,16165,2025-10-14,2025-03-29
+TXN-00667,Baguio,Meat,Cash,Member,Sofia,Paid,4,493,11986,2025-01-19,2025-03-09
+TXN-00668,Manila,Dairy,Cash,Member,John,Paid,13,82,19765,2025-10-07,2025-03-04
+TXN-00669,Cebu,Meat,Cash,Member,Kevin,Paid,13,309,18020,2025-12-06,2025-05-27
+TXN-00670,Manila,Snacks,Cash,Member,Mark,Pending,18,283,6301,2025-12-14,2025-06-03
+TXN-00671,Davao,Meat,Cash,Regular,Claire,Refunded,2,564,19648,2025-07-01,2025-04-18
+TXN-00672,Manila,Vegetables,Debit Card,Member,Mark,Paid,16,908,15680,2025-05-27,2025-05-29
+TXN-00673,Baguio,Vegetables,Debit Card,Member,Mark,Paid,1,357,19254,2025-06-25,2025-07-06
+TXN-00674,Batangas,Vegetables,Credit Card,Member,Claire,Paid,19,788,7499,2025-06-12,2025-12-16
+TXN-00675,Manila,Beverages,Credit Card,Regular,Sofia,Paid,9,845,19919,2025-06-24,2025-12-09
+TXN-00676,Baguio,Snacks,GCash,Member,Claire,Paid,3,119,17045,2025-02-16,2025-06-28
+TXN-00677,Baguio,Dairy,Credit Card,Member,Mark,Paid,7,503,7723,2025-09-13,2026-01-13
+TXN-00678,Davao,Dairy,Credit Card,Member,Kevin,Pending,10,488,10427,2025-06-23,2025-12-02
+TXN-00679,Baguio,Beverages,Cash,Member,Kevin,Paid,1,874,7287,2025-04-13,2025-09-24
+TXN-00680,Baguio,Meat,Cash,Member,Kevin,Paid,10,413,2280,2025-05-01,2025-05-30
+TXN-00681,Baguio,Beverages,Credit Card,Regular,Sofia,Paid,9,815,2060,2025-12-16,2025-09-05
+TXN-00682,Baguio,Meat,GCash,Member,Anna,Paid,15,530,5253,2025-05-25,2025-09-12
+TXN-00683,Cebu,Meat,Cash,Member,Claire,Paid,15,193,7135,2025-02-11,2025-01-30
+TXN-00684,Cebu,Frozen Goods,Credit Card,Member,Kevin,Paid,3,73,11571,2025-01-29,2025-12-19
+TXN-00685,Davao,Dairy,Credit Card,Member,Claire,Paid,5,474,19754,2025-09-30,2025-09-24
+TXN-00686,Manila,Vegetables,Debit Card,Member,Kevin,Paid,9,795,682,2025-01-14,2025-01-14
+TXN-00687,Baguio,Meat,GCash,Member,Sofia,Paid,9,894,15614,2025-11-02,2025-02-17
+TXN-00688,Manila,Frozen Goods,Debit Card,Member,Anna,Paid,7,224,15631,2025-11-09,2025-06-01
+TXN-00689,Manila,Dairy,GCash,Member,Anna,Paid,12,893,16772,2025-07-08,2025-02-20
+TXN-00690,Davao,Vegetables,Cash,Member,Kevin,Paid,9,374,8079,2025-12-26,2025-08-04
+TXN-00691,Baguio,Meat,GCash,Member,Sofia,Refunded,6,918,3160,2025-10-22,2025-05-13
+TXN-00692,Baguio,Meat,Credit Card,Regular,John,Paid,2,720,13831,2025-07-02,2026-01-08
+TXN-00693,Batangas,Beverages,Credit Card,Regular,Claire,Paid,9,909,12394,2025-12-18,2025-04-24
+TXN-00694,Manila,Beverages,GCash,Regular,Claire,Paid,17,397,17667,2025-02-05,2025-09-10
+TXN-00695,Manila,Dairy,GCash,Regular,Mark,Paid,1,847,14374,2025-02-06,2025-12-08
+TXN-00696,Cebu,Vegetables,GCash,Member,Sofia,Paid,19,67,17930,2025-01-14,2025-02-23
+TXN-00697,Batangas,Meat,Debit Card,Regular,Mark,Paid,6,93,16448,2025-05-03,2025-05-11
+TXN-00698,Cebu,Dairy,GCash,Regular,Kevin,Paid,5,204,2003,2025-03-24,2025-11-21
+TXN-00699,Cebu,Dairy,Cash,Member,Mark,Paid,2,916,14651,2025-06-08,2025-07-13
+TXN-00700,Cebu,Snacks,Debit Card,Regular,Anna,Pending,9,971,15241,2025-11-25,2025-03-21
+TXN-00701,Davao,Beverages,Debit Card,Regular,Claire,Paid,14,426,2477,2025-04-12,2025-02-27
+TXN-00702,Davao,Vegetables,GCash,Member,Mark,Refunded,4,792,947,2025-12-03,2025-04-08
+TXN-00703,Cebu,Meat,Cash,Member,Anna,Paid,4,932,14480,2025-03-24,2025-07-18
+TXN-00704,Batangas,Dairy,Debit Card,Member,Sofia,Paid,15,877,17723,2025-02-13,2025-05-16
+TXN-00705,Manila,Meat,Credit Card,Regular,Mark,Refunded,8,451,9624,2025-03-09,2025-05-28
+TXN-00706,Batangas,Snacks,Debit Card,Regular,Kevin,Paid,4,274,15331,2025-02-17,2025-06-22
+TXN-00707,Baguio,Vegetables,GCash,Member,Kevin,Paid,16,266,11798,2025-02-26,2025-03-05
+TXN-00708,Davao,Dairy,Cash,Member,Kevin,Paid,4,617,10671,2025-03-16,2025-03-07
+TXN-00709,Manila,Meat,GCash,Regular,Claire,Paid,16,80,12414,2025-01-22,2025-10-23
+TXN-00710,Manila,Beverages,Credit Card,Member,Mark,Paid,12,918,11529,2025-05-12,2025-07-31
+TXN-00711,Baguio,Snacks,Credit Card,Regular,Sofia,Paid,16,108,2465,2025-10-29,2025-04-20
+TXN-00712,Baguio,Vegetables,Credit Card,Member,Mark,Refunded,19,941,10704,2025-09-24,2025-10-10
+TXN-00713,Cebu,Snacks,GCash,Member,Claire,Paid,8,947,11466,2025-10-14,2025-06-22
+TXN-00714,Davao,Beverages,Debit Card,Regular,Anna,Pending,6,402,5155,2025-04-30,2025-01-13
+TXN-00715,Davao,Vegetables,GCash,Member,Claire,Pending,10,984,5722,2025-09-03,2025-11-30
+TXN-00716,Batangas,Snacks,Cash,Member,Kevin,Paid,5,494,16856,2025-02-25,2025-08-09
+TXN-00717,Cebu,Frozen Goods,Debit Card,Member,Anna,Paid,18,284,7883,2025-02-07,2025-12-09
+TXN-00718,Cebu,Beverages,Credit Card,Regular,Kevin,Refunded,10,156,2049,2025-09-02,2025-10-14
+TXN-00719,Cebu,Beverages,GCash,Member,John,Pending,10,240,16728,2025-01-21,2025-06-22
+TXN-00720,Cebu,Beverages,Credit Card,Member,Claire,Paid,7,579,10132,2025-04-20,2025-08-25
+TXN-00721,Davao,Frozen Goods,Credit Card,Member,Claire,Paid,18,962,11719,2025-04-04,2025-06-16
+TXN-00722,Davao,Frozen Goods,Cash,Member,Sofia,Paid,1,787,16608,2025-05-16,2025-07-07
+TXN-00723,Cebu,Meat,Debit Card,Member,Mark,Paid,7,728,12924,2025-08-19,2025-06-20
+TXN-00724,Batangas,Dairy,Cash,Member,Anna,Paid,1,632,11045,2025-01-08,2025-02-22
+TXN-00725,Manila,Snacks,Cash,Regular,Anna,Paid,15,923,2019,2025-11-24,2025-11-16
+TXN-00726,Manila,Meat,Cash,Regular,Sofia,Paid,4,615,9927,2025-10-17,2025-07-09
+TXN-00727,Batangas,Snacks,Credit Card,Member,Sofia,Paid,10,294,9717,2025-09-08,2025-05-01
+TXN-00728,Cebu,Dairy,Cash,Regular,Mark,Paid,9,911,9832,2025-12-27,2025-04-16
+TXN-00729,Davao,Frozen Goods,Cash,Regular,Kevin,Paid,2,125,630,2025-03-28,2025-06-12
+TXN-00730,Manila,Dairy,Debit Card,Member,Mark,Paid,14,596,7949,2025-07-23,2025-10-23
+TXN-00731,Baguio,Frozen Goods,Debit Card,Regular,Claire,Paid,16,316,7029,2025-08-07,2025-02-11
+TXN-00732,Baguio,Dairy,Cash,Regular,Kevin,Paid,1,366,4449,2025-08-29,2026-01-13
+TXN-00733,Batangas,Meat,Debit Card,Regular,John,Paid,2,861,14556,2025-11-16,2025-12-31
+TXN-00734,Cebu,Vegetables,Debit Card,Regular,Mark,Paid,7,170,11395,2025-09-15,2025-06-15
+TXN-00735,Manila,Meat,Cash,Regular,Sofia,Pending,10,885,18285,2025-04-19,2025-11-18
+TXN-00736,Cebu,Snacks,Credit Card,Regular,Kevin,Paid,1,74,5256,2025-09-13,2026-01-10
+TXN-00737,Manila,Meat,Cash,Regular,Mark,Paid,13,481,9328,2025-10-09,2025-12-02
+TXN-00738,Batangas,Beverages,Debit Card,Regular,Anna,Paid,1,209,12020,2025-08-08,2025-06-10
+TXN-00739,Batangas,Snacks,Credit Card,Member,John,Pending,5,645,7532,2025-03-24,2025-09-22
+TXN-00740,Baguio,Dairy,GCash,Member,Claire,Paid,16,163,12303,2025-04-17,2025-12-20
+TXN-00741,Cebu,Snacks,Credit Card,Regular,Anna,Paid,15,784,6289,2025-03-10,2025-01-19
+TXN-00742,Baguio,Vegetables,Debit Card,Regular,Anna,Paid,17,949,1242,2025-04-07,2025-06-23
+TXN-00743,Cebu,Frozen Goods,Credit Card,Member,John,Paid,16,551,7714,2025-07-31,2025-12-19
+TXN-00744,Baguio,Dairy,Cash,Regular,Claire,Paid,13,215,14353,2025-10-13,2025-02-03
+TXN-00745,Davao,Snacks,GCash,Regular,Sofia,Paid,11,752,18113,2025-08-25,2025-09-19
+TXN-00746,Davao,Dairy,GCash,Member,Kevin,Paid,17,224,17246,2025-01-08,2025-07-30
+TXN-00747,Davao,Dairy,GCash,Member,Claire,Paid,17,50,7005,2025-10-21,2025-11-27
+TXN-00748,Davao,Dairy,Debit Card,Member,Mark,Paid,2,948,4989,2025-07-08,2025-06-14
+TXN-00749,Manila,Frozen Goods,Debit Card,Regular,Anna,Paid,13,790,4939,2025-03-22,2025-01-06
+TXN-00750,Davao,Meat,GCash,Regular,Mark,Refunded,14,135,4057,2025-04-18,2025-02-04
+TXN-00751,Batangas,Dairy,Credit Card,Member,Sofia,Paid,11,623,657,2025-11-17,2025-10-08
+TXN-00752,Batangas,Beverages,GCash,Member,Mark,Refunded,10,369,4721,2025-03-08,2025-05-26
+TXN-00753,Manila,Vegetables,Credit Card,Regular,Claire,Paid,3,450,15032,2025-06-23,2025-12-18
+TXN-00754,Davao,Frozen Goods,Credit Card,Member,Mark,Paid,17,431,939,2025-12-12,2025-03-13
+TXN-00755,Davao,Snacks,Debit Card,Regular,Sofia,Paid,15,767,9343,2025-12-17,2025-12-15
+TXN-00756,Davao,Frozen Goods,Credit Card,Regular,Sofia,Pending,9,666,9696,2025-11-24,2025-08-19
+TXN-00757,Baguio,Snacks,GCash,Member,Sofia,Paid,10,367,7098,2025-02-12,2025-05-06
+TXN-00758,Cebu,Frozen Goods,Debit Card,Member,Claire,Paid,8,852,10229,2025-07-06,2025-10-06
+TXN-00759,Baguio,Snacks,Cash,Regular,Sofia,Paid,13,299,610,2025-10-29,2025-09-29
+TXN-00760,Cebu,Dairy,Cash,Member,Anna,Paid,18,574,11696,2025-07-19,2025-12-24
+TXN-00761,Davao,Meat,Debit Card,Member,Sofia,Paid,5,724,13074,2025-02-08,2025-01-16
+TXN-00762,Davao,Snacks,GCash,Member,Mark,Paid,6,604,1237,2025-08-08,2025-08-31
+TXN-00763,Baguio,Snacks,Cash,Member,Kevin,Paid,17,947,13800,2025-11-03,2025-06-03
+TXN-00764,Baguio,Beverages,Cash,Regular,Mark,Paid,11,672,4766,2025-01-04,2025-02-23
+TXN-00765,Cebu,Snacks,Credit Card,Regular,Kevin,Paid,16,766,9006,2025-05-01,2025-05-30
+TXN-00766,Batangas,Beverages,Credit Card,Regular,Mark,Paid,9,945,10578,2025-12-02,2025-12-25
+TXN-00767,Cebu,Vegetables,GCash,Regular,Claire,Paid,2,305,2754,2025-03-18,2025-08-08
+TXN-00768,Baguio,Dairy,Debit Card,Member,Mark,Paid,5,356,1090,2025-06-28,2025-04-24
+TXN-00769,Baguio,Beverages,GCash,Member,Claire,Paid,1,999,2260,2025-05-13,2025-10-16
+TXN-00770,Manila,Meat,Debit Card,Regular,Claire,Paid,4,193,15236,2025-11-07,2025-10-05
+TXN-00771,Baguio,Dairy,Cash,Regular,Sofia,Pending,4,707,10436,2025-08-17,2025-03-25
+TXN-00772,Manila,Beverages,Credit Card,Member,Anna,Pending,3,440,14369,2025-10-03,2025-08-07
+TXN-00773,Batangas,Dairy,GCash,Regular,Kevin,Refunded,9,862,16306,2025-06-01,2025-08-15
+TXN-00774,Cebu,Dairy,GCash,Regular,Sofia,Paid,12,725,2163,2025-06-13,2025-09-28
+TXN-00775,Cebu,Dairy,Debit Card,Member,Sofia,Paid,10,218,10895,2025-10-17,2025-01-16
+TXN-00776,Manila,Vegetables,Debit Card,Regular,Claire,Paid,2,347,18461,2025-04-19,2025-10-18
+TXN-00777,Cebu,Meat,GCash,Member,Claire,Paid,11,282,8667,2025-05-06,2025-12-06
+TXN-00778,Baguio,Frozen Goods,Debit Card,Member,Kevin,Paid,10,952,9033,2025-08-28,2025-09-23
+TXN-00779,Davao,Frozen Goods,GCash,Regular,Mark,Paid,6,320,19151,2025-11-06,2025-07-19
+TXN-00780,Manila,Beverages,GCash,Member,Mark,Refunded,18,109,15719,2025-12-11,2025-06-08
+TXN-00781,Cebu,Dairy,GCash,Regular,Sofia,Refunded,2,345,5019,2025-05-26,2025-11-30
+TXN-00782,Manila,Beverages,Cash,Member,John,Paid,2,516,11841,2025-09-09,2025-07-27
+TXN-00783,Manila,Vegetables,Debit Card,Regular,John,Paid,10,284,8898,2025-07-02,2025-06-24
+TXN-00784,Davao,Vegetables,Credit Card,Regular,Mark,Paid,16,726,17027,2025-11-05,2025-07-04
+TXN-00785,Baguio,Snacks,Credit Card,Regular,John,Paid,12,755,14666,2025-11-02,2025-09-23
+TXN-00786,Manila,Vegetables,Debit Card,Member,Mark,Paid,1,283,983,2025-03-13,2025-09-04
+TXN-00787,Cebu,Snacks,GCash,Member,Claire,Paid,8,417,9515,2025-08-07,2025-02-06
+TXN-00788,Batangas,Meat,Credit Card,Regular,Sofia,Paid,16,744,11185,2025-07-26,2026-01-09
+TXN-00789,Manila,Beverages,Credit Card,Member,Anna,Paid,18,894,15108,2025-06-22,2025-09-17
+TXN-00790,Manila,Meat,Debit Card,Regular,Sofia,Paid,13,281,18552,2025-05-21,2025-01-20
+TXN-00791,Davao,Vegetables,Credit Card,Regular,Mark,Paid,15,922,8220,2025-09-29,2025-01-24
+TXN-00792,Baguio,Meat,GCash,Member,Mark,Paid,12,540,7920,2025-08-02,2025-04-15
+TXN-00793,Batangas,Meat,Debit Card,Regular,Sofia,Refunded,8,668,12001,2025-09-26,2025-08-30
+TXN-00794,Cebu,Meat,GCash,Member,Kevin,Paid,10,552,18270,2025-01-20,2025-12-28
+TXN-00795,Batangas,Vegetables,Credit Card,Regular,Mark,Paid,14,939,16359,2025-03-07,2025-07-24
+TXN-00796,Cebu,Dairy,Credit Card,Member,John,Paid,5,784,9749,2025-10-30,2025-09-11
+TXN-00797,Baguio,Meat,GCash,Regular,John,Paid,18,641,8369,2025-05-27,2025-05-23
+TXN-00798,Cebu,Snacks,Cash,Regular,Mark,Pending,19,795,11905,2025-06-14,2025-10-30
+TXN-00799,Davao,Vegetables,Credit Card,Member,Mark,Paid,15,430,17792,2025-11-06,2025-05-24
+TXN-00800,Davao,Meat,Cash,Regular,Kevin,Paid,6,745,10479,2025-01-06,2025-09-29
+TXN-00801,Davao,Dairy,Credit Card,Regular,John,Paid,11,477,8844,2025-01-14,2025-11-04
+TXN-00802,Davao,Vegetables,Cash,Member,Mark,Pending,11,746,13385,2025-05-12,2025-04-21
+TXN-00803,Batangas,Frozen Goods,Cash,Regular,Mark,Paid,18,695,8573,2025-12-08,2025-01-09
+TXN-00804,Baguio,Dairy,Cash,Member,Kevin,Paid,18,781,10779,2025-08-31,2025-03-11
+TXN-00805,Cebu,Snacks,GCash,Regular,Kevin,Paid,10,849,14705,2025-08-19,2025-07-10
+TXN-00806,Cebu,Meat,Cash,Member,Sofia,Paid,2,413,11085,2025-08-16,2025-06-29
+TXN-00807,Davao,Frozen Goods,Cash,Regular,Kevin,Paid,9,251,12491,2025-06-11,2025-03-05
+TXN-00808,Davao,Frozen Goods,Cash,Regular,Anna,Paid,14,931,4961,2025-10-10,2025-03-10
+TXN-00809,Manila,Vegetables,Credit Card,Regular,John,Paid,19,195,19260,2025-09-20,2025-07-26
+TXN-00810,Baguio,Frozen Goods,Cash,Member,Sofia,Refunded,10,885,1696,2025-05-11,2025-01-07
+TXN-00811,Batangas,Snacks,Credit Card,Member,Anna,Paid,4,688,16963,2025-08-13,2025-04-30
+TXN-00812,Cebu,Snacks,Cash,Member,Mark,Paid,6,506,19796,2025-09-15,2025-11-10
+TXN-00813,Manila,Beverages,Cash,Member,Mark,Paid,14,184,10255,2025-08-22,2025-02-01
+TXN-00814,Manila,Snacks,GCash,Regular,Sofia,Paid,4,675,8019,2025-12-02,2025-01-07
+TXN-00815,Cebu,Dairy,Credit Card,Regular,Kevin,Paid,15,313,10434,2025-11-12,2025-07-27
+TXN-00816,Batangas,Frozen Goods,Cash,Member,Mark,Paid,16,113,14728,2025-01-24,2025-06-07
+TXN-00817,Manila,Snacks,Credit Card,Member,Claire,Paid,7,540,2172,2025-09-28,2025-03-09
+TXN-00818,Manila,Vegetables,Credit Card,Member,Sofia,Paid,17,696,9587,2025-04-05,2025-11-27
+TXN-00819,Baguio,Beverages,Debit Card,Regular,Anna,Paid,19,90,5724,2025-05-22,2026-01-06
+TXN-00820,Batangas,Frozen Goods,GCash,Member,Sofia,Paid,19,345,1038,2025-07-01,2025-12-20
+TXN-00821,Manila,Beverages,GCash,Member,John,Paid,17,52,8276,2025-07-25,2025-12-03
+TXN-00822,Batangas,Frozen Goods,GCash,Regular,Kevin,Paid,6,962,861,2025-03-22,2026-01-15
+TXN-00823,Cebu,Vegetables,Debit Card,Regular,Kevin,Paid,11,755,13041,2025-10-01,2025-10-17
+TXN-00824,Davao,Beverages,Debit Card,Member,Sofia,Pending,16,159,1769,2025-10-03,2025-05-21
+TXN-00825,Manila,Meat,GCash,Regular,Mark,Refunded,8,270,7228,2025-07-27,2025-10-28
+TXN-00826,Baguio,Dairy,Debit Card,Member,Mark,Paid,11,419,19169,2025-10-23,2025-01-14
+TXN-00827,Cebu,Dairy,Debit Card,Regular,Claire,Paid,7,417,12191,2025-02-08,2025-06-02
+TXN-00828,Batangas,Frozen Goods,Debit Card,Member,Claire,Paid,19,485,18415,2025-10-15,2025-11-10
+TXN-00829,Cebu,Meat,GCash,Member,Kevin,Refunded,10,967,7408,2025-05-04,2025-12-19
+TXN-00830,Manila,Beverages,GCash,Member,Claire,Paid,9,53,1226,2025-12-30,2025-04-20
+TXN-00831,Batangas,Meat,GCash,Member,Anna,Paid,4,293,6121,2025-10-10,2026-01-12
+TXN-00832,Davao,Meat,Debit Card,Regular,Claire,Paid,15,951,6537,2025-06-29,2025-12-23
+TXN-00833,Cebu,Beverages,GCash,Regular,Anna,Refunded,13,215,7139,2025-04-07,2025-05-30
+TXN-00834,Manila,Vegetables,Debit Card,Regular,Claire,Paid,2,75,17687,2025-07-10,2026-01-03
+TXN-00835,Baguio,Meat,Cash,Regular,Kevin,Paid,2,444,4235,2025-03-15,2025-07-24
+TXN-00836,Batangas,Meat,Debit Card,Member,Kevin,Paid,16,523,15211,2025-09-30,2025-11-04
+TXN-00837,Cebu,Vegetables,Credit Card,Member,Anna,Paid,9,66,12064,2025-02-18,2025-01-22
+TXN-00838,Cebu,Meat,GCash,Regular,Sofia,Paid,13,777,8811,2025-12-03,2025-03-02
+TXN-00839,Davao,Meat,GCash,Regular,Kevin,Paid,3,141,8004,2025-07-29,2025-01-22
+TXN-00840,Davao,Meat,Credit Card,Regular,Sofia,Paid,9,532,2383,2025-04-26,2025-12-30
+TXN-00841,Baguio,Dairy,Debit Card,Regular,Mark,Paid,13,592,2577,2025-01-23,2025-09-03
+TXN-00842,Baguio,Snacks,Cash,Regular,Anna,Paid,2,254,3193,2025-04-08,2025-03-15
+TXN-00843,Manila,Vegetables,Credit Card,Member,Kevin,Paid,8,551,7307,2025-11-24,2025-03-18
+TXN-00844,Manila,Meat,Credit Card,Member,John,Paid,9,980,9494,2025-11-09,2025-07-06
+TXN-00845,Baguio,Dairy,Debit Card,Member,Mark,Paid,16,449,14941,2025-07-09,2025-03-20
+TXN-00846,Baguio,Vegetables,GCash,Regular,Sofia,Paid,2,256,6327,2025-07-01,2025-03-07
+TXN-00847,Batangas,Frozen Goods,Debit Card,Regular,Kevin,Paid,6,668,13380,2025-05-28,2025-12-09
+TXN-00848,Davao,Frozen Goods,Credit Card,Regular,Anna,Paid,8,195,3635,2025-12-08,2025-10-18
+TXN-00849,Manila,Meat,Credit Card,Regular,Claire,Paid,5,928,10682,2025-01-23,2025-02-26
+TXN-00850,Davao,Dairy,GCash,Member,John,Refunded,9,150,3013,2025-04-15,2025-11-28
+TXN-00851,Davao,Dairy,GCash,Member,Sofia,Paid,1,929,2440,2025-06-12,2025-09-17
+TXN-00852,Baguio,Vegetables,GCash,Regular,Mark,Paid,9,879,5389,2025-03-08,2025-07-10
+TXN-00853,Batangas,Vegetables,Debit Card,Member,Anna,Paid,10,929,697,2025-10-17,2025-01-07
+TXN-00854,Cebu,Dairy,GCash,Member,John,Paid,4,290,15125,2025-10-16,2025-01-07
+TXN-00855,Batangas,Vegetables,Credit Card,Regular,Anna,Refunded,3,972,7245,2025-02-15,2025-07-11
+TXN-00856,Batangas,Dairy,Credit Card,Regular,Kevin,Refunded,10,808,3002,2025-03-22,2025-05-29
+TXN-00857,Davao,Snacks,Cash,Regular,Claire,Paid,15,212,9055,2025-05-27,2025-09-16
+TXN-00858,Batangas,Dairy,Debit Card,Regular,Mark,Paid,11,933,7794,2025-08-10,2025-08-07
+TXN-00859,Manila,Frozen Goods,Cash,Regular,Anna,Paid,14,222,4930,2025-12-09,2025-04-01
+TXN-00860,Davao,Vegetables,Credit Card,Regular,Sofia,Paid,6,551,9934,2025-01-15,2025-11-09
+TXN-00861,Manila,Dairy,Cash,Member,Kevin,Paid,12,596,10589,2025-05-01,2025-12-19
+TXN-00862,Cebu,Dairy,Credit Card,Member,Kevin,Paid,13,333,15868,2025-03-19,2025-01-11
+TXN-00863,Davao,Vegetables,Cash,Regular,Mark,Paid,17,408,10464,2025-11-18,2025-03-29
+TXN-00864,Cebu,Snacks,GCash,Member,Kevin,Paid,16,430,2260,2025-10-22,2025-09-08
+TXN-00865,Davao,Snacks,Cash,Regular,Sofia,Pending,3,919,13368,2025-08-29,2025-11-23
+TXN-00866,Baguio,Vegetables,GCash,Regular,Anna,Paid,2,954,14585,2025-01-18,2025-06-01
+TXN-00867,Batangas,Beverages,GCash,Regular,Mark,Refunded,11,960,3022,2025-09-13,2025-04-24
+TXN-00868,Baguio,Vegetables,Debit Card,Regular,Kevin,Paid,9,582,3904,2025-10-04,2025-01-31
+TXN-00869,Cebu,Vegetables,GCash,Member,Kevin,Paid,3,869,2468,2025-01-27,2025-05-09
+TXN-00870,Batangas,Snacks,GCash,Regular,Sofia,Paid,18,212,15257,2025-01-02,2025-03-20
+TXN-00871,Davao,Snacks,Cash,Member,Claire,Paid,15,658,8193,2025-12-19,2025-02-25
+TXN-00872,Batangas,Vegetables,Credit Card,Regular,Claire,Paid,14,356,4032,2025-10-22,2025-11-02
+TXN-00873,Manila,Vegetables,Debit Card,Regular,Kevin,Paid,2,388,11652,2025-11-08,2025-02-04
+TXN-00874,Batangas,Vegetables,GCash,Regular,Anna,Pending,17,104,5708,2025-12-29,2025-04-16
+TXN-00875,Manila,Snacks,Debit Card,Member,Mark,Paid,8,382,12999,2025-08-27,2025-06-22
+TXN-00876,Batangas,Vegetables,Cash,Regular,Kevin,Paid,10,176,9392,2025-01-13,2025-01-23
+TXN-00877,Manila,Vegetables,GCash,Regular,John,Pending,18,989,9962,2025-07-03,2025-10-15
+TXN-00878,Cebu,Meat,Cash,Regular,Mark,Paid,19,754,5631,2025-07-13,2025-04-16
+TXN-00879,Baguio,Beverages,Debit Card,Member,Claire,Paid,8,292,10512,2025-02-25,2025-05-30
+TXN-00880,Davao,Frozen Goods,Cash,Member,Kevin,Paid,8,910,6444,2025-08-18,2025-09-30
+TXN-00881,Batangas,Beverages,Debit Card,Member,Sofia,Refunded,3,649,16859,2025-01-28,2025-10-04
+TXN-00882,Baguio,Meat,Cash,Regular,John,Pending,3,897,7987,2025-11-16,2025-10-27
+TXN-00883,Davao,Frozen Goods,Debit Card,Member,Kevin,Pending,12,458,18093,2025-03-12,2025-06-22
+TXN-00884,Davao,Vegetables,Credit Card,Regular,Anna,Paid,17,552,16258,2025-07-29,2025-02-17
+TXN-00885,Manila,Meat,Cash,Member,John,Refunded,4,776,19423,2025-07-03,2025-04-25
+TXN-00886,Cebu,Vegetables,Cash,Member,Kevin,Paid,17,653,18097,2025-12-22,2025-10-03
+TXN-00887,Cebu,Snacks,Credit Card,Regular,Anna,Paid,14,352,3779,2025-02-10,2025-11-01
+TXN-00888,Baguio,Dairy,Credit Card,Member,John,Paid,19,513,7640,2025-09-17,2025-07-27
+TXN-00889,Cebu,Meat,Cash,Regular,Anna,Paid,9,284,9588,2025-12-10,2025-08-31
+TXN-00890,Batangas,Snacks,Credit Card,Regular,Anna,Pending,12,745,7174,2025-03-25,2025-10-29
+TXN-00891,Cebu,Meat,GCash,Member,John,Pending,5,87,4096,2025-02-15,2025-07-16
+TXN-00892,Baguio,Meat,Debit Card,Regular,John,Paid,11,188,5795,2025-06-08,2025-06-14
+TXN-00893,Cebu,Snacks,Debit Card,Regular,Anna,Paid,3,244,14335,2025-12-10,2025-06-26
+TXN-00894,Batangas,Frozen Goods,Debit Card,Member,Claire,Paid,15,576,2466,2025-01-07,2025-12-10
+TXN-00895,Manila,Beverages,GCash,Member,John,Refunded,14,818,14264,2025-11-29,2025-09-29
+TXN-00896,Baguio,Vegetables,Credit Card,Regular,Kevin,Paid,11,696,6864,2025-05-16,2025-04-21
+TXN-00897,Manila,Meat,Credit Card,Member,Mark,Paid,8,50,15627,2025-07-02,2025-06-22
+TXN-00898,Manila,Vegetables,Cash,Regular,Sofia,Paid,4,610,16392,2025-07-16,2025-12-19
+TXN-00899,Manila,Dairy,Credit Card,Regular,Anna,Paid,12,145,1714,2025-06-21,2025-07-22
+TXN-00900,Davao,Snacks,Cash,Member,Anna,Paid,8,762,14496,2025-12-15,2025-06-18
+TXN-00901,Davao,Vegetables,GCash,Member,Sofia,Pending,6,462,18900,2025-10-03,2025-04-13
+TXN-00902,Manila,Snacks,Debit Card,Member,Claire,Paid,15,587,16980,2025-03-19,2025-03-28
+TXN-00903,Baguio,Vegetables,Debit Card,Member,Sofia,Paid,12,904,16988,2025-06-27,2025-05-23
+TXN-00904,Batangas,Beverages,Debit Card,Regular,John,Paid,16,478,5833,2025-01-27,2025-12-04
+TXN-00905,Batangas,Beverages,Credit Card,Regular,Sofia,Paid,16,284,3316,2025-04-30,2025-08-02
+TXN-00906,Cebu,Beverages,Cash,Member,Anna,Pending,4,398,4464,2025-10-08,2025-02-21
+TXN-00907,Baguio,Beverages,Cash,Member,Sofia,Paid,11,805,12369,2025-11-04,2025-04-23
+TXN-00908,Davao,Beverages,GCash,Regular,Mark,Paid,13,919,17961,2025-07-15,2025-09-29
+TXN-00909,Manila,Beverages,Credit Card,Regular,Kevin,Paid,9,530,13929,2025-10-04,2025-03-07
+TXN-00910,Cebu,Snacks,GCash,Regular,John,Paid,4,888,5060,2025-01-18,2025-12-11
+TXN-00911,Batangas,Meat,Cash,Regular,Sofia,Paid,12,445,18881,2025-10-22,2025-07-03
+TXN-00912,Davao,Vegetables,Cash,Member,Anna,Paid,9,400,8401,2025-09-28,2025-11-29
+TXN-00913,Davao,Beverages,Debit Card,Regular,Kevin,Paid,13,465,8941,2025-02-22,2025-01-11
+TXN-00914,Manila,Snacks,Credit Card,Regular,John,Paid,16,935,7830,2025-10-21,2025-08-23
+TXN-00915,Batangas,Snacks,Cash,Member,Anna,Paid,6,965,17983,2025-02-21,2025-10-26
+TXN-00916,Baguio,Snacks,Debit Card,Regular,Claire,Paid,10,936,17079,2025-08-04,2025-09-02
+TXN-00917,Davao,Meat,Credit Card,Regular,Mark,Paid,13,100,1078,2025-03-13,2025-12-18
+TXN-00918,Manila,Vegetables,GCash,Member,Claire,Paid,7,130,830,2025-01-28,2025-09-25
+TXN-00919,Baguio,Meat,Credit Card,Member,Mark,Refunded,19,85,156,2025-09-09,2025-04-29
+TXN-00920,Batangas,Frozen Goods,Credit Card,Member,Sofia,Refunded,19,116,2343,2025-02-04,2025-05-25
+TXN-00921,Davao,Snacks,Cash,Regular,John,Paid,17,690,1801,2025-07-20,2025-07-21
+TXN-00922,Baguio,Frozen Goods,Cash,Regular,Sofia,Paid,13,931,17770,2025-09-06,2025-08-28
+TXN-00923,Baguio,Dairy,Credit Card,Member,Mark,Paid,13,716,8403,2025-04-09,2025-12-01
+TXN-00924,Baguio,Beverages,Cash,Member,Mark,Paid,2,806,15200,2025-11-04,2025-09-04
+TXN-00925,Davao,Beverages,Cash,Regular,Mark,Refunded,10,672,13098,2025-05-20,2025-12-13
+TXN-00926,Davao,Meat,Cash,Member,Kevin,Paid,13,729,9493,2025-03-24,2025-01-09
+TXN-00927,Cebu,Vegetables,Debit Card,Member,Anna,Paid,9,530,1047,2025-02-17,2025-06-02
+TXN-00928,Batangas,Frozen Goods,Debit Card,Member,John,Refunded,1,517,6653,2025-10-05,2025-07-31
+TXN-00929,Manila,Vegetables,Credit Card,Regular,Sofia,Refunded,14,191,857,2025-09-05,2026-01-03
+TXN-00930,Baguio,Meat,Cash,Regular,Sofia,Paid,16,405,14966,2025-06-26,2025-06-08
+TXN-00931,Cebu,Beverages,Debit Card,Regular,Claire,Paid,15,758,11680,2025-02-21,2025-02-28
+TXN-00932,Manila,Vegetables,Credit Card,Regular,Mark,Paid,1,520,5751,2025-03-20,2025-03-28
+TXN-00933,Cebu,Vegetables,Cash,Regular,Mark,Paid,17,670,7373,2025-11-18,2025-02-25
+TXN-00934,Davao,Beverages,GCash,Regular,Mark,Pending,13,937,10133,2025-03-05,2025-07-21
+TXN-00935,Baguio,Frozen Goods,Cash,Member,Sofia,Refunded,15,640,3635,2025-01-08,2025-05-03
+TXN-00936,Manila,Beverages,Cash,Regular,Claire,Paid,16,951,18777,2025-08-02,2025-04-19
+TXN-00937,Manila,Vegetables,Debit Card,Regular,Anna,Paid,16,722,17588,2025-01-25,2025-11-01
+TXN-00938,Manila,Frozen Goods,Credit Card,Member,Kevin,Refunded,2,488,8953,2025-09-13,2025-05-13
+TXN-00939,Manila,Frozen Goods,Credit Card,Regular,John,Paid,17,580,1008,2025-08-31,2025-07-18
+TXN-00940,Manila,Beverages,Debit Card,Regular,Anna,Paid,11,176,4717,2025-07-17,2025-02-17
+TXN-00941,Cebu,Vegetables,Cash,Member,Sofia,Paid,8,254,10148,2025-04-04,2025-08-17
+TXN-00942,Baguio,Meat,GCash,Member,Kevin,Paid,3,78,2411,2025-07-26,2025-09-03
+TXN-00943,Davao,Vegetables,Cash,Member,Kevin,Paid,12,494,16120,2025-01-15,2025-07-23
+TXN-00944,Davao,Snacks,Cash,Regular,Kevin,Paid,16,768,17273,2025-06-27,2025-09-19
+TXN-00945,Davao,Dairy,GCash,Member,Mark,Paid,14,513,13685,2025-03-16,2025-06-28
+TXN-00946,Davao,Meat,Debit Card,Regular,John,Paid,16,329,14117,2025-04-14,2025-01-25
+TXN-00947,Cebu,Frozen Goods,Credit Card,Regular,Sofia,Paid,17,200,16655,2025-10-21,2025-06-25
+TXN-00948,Batangas,Meat,Debit Card,Regular,Sofia,Paid,11,289,12652,2025-06-17,2025-10-02
+TXN-00949,Baguio,Frozen Goods,Debit Card,Regular,Kevin,Paid,17,315,13437,2025-04-25,2025-12-07
+TXN-00950,Manila,Frozen Goods,Cash,Member,Sofia,Refunded,19,743,1985,2025-02-08,2025-09-19
+TXN-00951,Batangas,Meat,Credit Card,Member,John,Paid,1,154,1149,2025-12-30,2025-10-14
+TXN-00952,Davao,Frozen Goods,Credit Card,Regular,John,Paid,12,986,10603,2025-09-30,2025-01-02
+TXN-00953,Batangas,Frozen Goods,Debit Card,Member,Claire,Paid,15,482,1261,2025-05-15,2025-03-28
+TXN-00954,Baguio,Snacks,GCash,Regular,Claire,Refunded,18,962,915,2025-08-20,2025-12-05
+TXN-00955,Manila,Vegetables,Debit Card,Regular,Anna,Paid,14,546,3866,2025-02-08,2025-03-11
+TXN-00956,Manila,Vegetables,GCash,Regular,John,Paid,1,489,3339,2025-10-18,2025-02-01
+TXN-00957,Baguio,Dairy,Credit Card,Member,John,Paid,13,797,14042,2025-11-03,2025-07-18
+TXN-00958,Baguio,Dairy,Debit Card,Regular,John,Paid,15,734,8372,2025-02-16,2025-04-02
+TXN-00959,Davao,Snacks,Cash,Regular,Claire,Paid,7,207,19288,2025-02-05,2025-12-16
+TXN-00960,Manila,Dairy,Debit Card,Member,Kevin,Paid,15,221,969,2025-11-16,2025-01-17
+TXN-00961,Batangas,Meat,Credit Card,Member,Kevin,Paid,10,543,5626,2025-04-05,2025-11-07
+TXN-00962,Cebu,Beverages,Cash,Member,Sofia,Paid,14,360,7841,2025-12-27,2025-10-04
+TXN-00963,Cebu,Beverages,Cash,Member,Kevin,Paid,6,452,4794,2025-01-13,2025-12-05
+TXN-00964,Baguio,Beverages,GCash,Regular,Mark,Paid,14,718,2034,2025-05-26,2025-06-12
+TXN-00965,Davao,Snacks,Cash,Member,Claire,Paid,12,819,17187,2025-03-06,2025-07-12
+TXN-00966,Cebu,Snacks,Cash,Regular,John,Paid,11,725,16418,2025-08-16,2025-06-01
+TXN-00967,Manila,Frozen Goods,Debit Card,Member,Kevin,Paid,19,708,19007,2025-08-30,2026-01-01
+TXN-00968,Baguio,Beverages,Credit Card,Member,Claire,Paid,2,952,19123,2025-01-08,2025-04-24
+TXN-00969,Batangas,Meat,GCash,Member,Kevin,Paid,1,715,6259,2025-10-31,2025-10-01
+TXN-00970,Baguio,Dairy,Debit Card,Member,Anna,Refunded,8,512,15819,2025-12-07,2025-06-26
+TXN-00971,Batangas,Meat,Cash,Member,John,Pending,14,416,13093,2025-02-12,2025-05-30
+TXN-00972,Baguio,Dairy,Cash,Member,Anna,Paid,9,599,13913,2025-09-01,2025-06-28
+TXN-00973,Baguio,Beverages,GCash,Regular,John,Paid,2,692,1264,2025-06-30,2025-08-12
+TXN-00974,Baguio,Beverages,Credit Card,Member,Claire,Paid,5,919,719,2025-03-26,2025-09-17
+TXN-00975,Batangas,Beverages,GCash,Member,Sofia,Refunded,8,304,8082,2025-06-04,2025-10-01
+TXN-00976,Batangas,Snacks,Debit Card,Member,Kevin,Paid,16,257,3166,2025-10-02,2025-07-09
+TXN-00977,Baguio,Dairy,GCash,Member,Kevin,Paid,16,499,8738,2025-01-23,2025-11-03
+TXN-00978,Cebu,Snacks,Cash,Regular,Mark,Paid,13,144,2437,2025-04-25,2026-01-14
+TXN-00979,Davao,Snacks,Debit Card,Member,Anna,Paid,15,909,5694,2025-11-02,2025-04-01
+TXN-00980,Davao,Vegetables,Cash,Member,Kevin,Refunded,1,888,2560,2025-10-26,2025-12-10
+TXN-00981,Davao,Meat,Credit Card,Member,Claire,Paid,3,527,6920,2025-04-09,2025-09-20
+TXN-00982,Batangas,Meat,Cash,Member,Sofia,Paid,6,732,3542,2025-04-14,2025-06-06
+TXN-00983,Batangas,Frozen Goods,Cash,Regular,Claire,Refunded,14,811,16291,2025-02-20,2025-07-20
+TXN-00984,Cebu,Snacks,GCash,Member,Anna,Paid,4,239,19195,2025-12-28,2025-02-25
+TXN-00985,Davao,Dairy,Cash,Regular,Mark,Paid,18,760,16426,2025-04-22,2025-09-12
+TXN-00986,Davao,Vegetables,Debit Card,Member,Kevin,Paid,15,533,10629,2025-09-01,2025-06-23
+TXN-00987,Baguio,Vegetables,Debit Card,Regular,Claire,Pending,9,782,17775,2025-06-18,2025-07-20
+TXN-00988,Batangas,Meat,Credit Card,Regular,John,Paid,18,585,10490,2025-03-13,2025-04-13
+TXN-00989,Davao,Snacks,Debit Card,Member,Sofia,Paid,3,805,14130,2025-05-19,2025-10-13
+TXN-00990,Cebu,Frozen Goods,GCash,Member,Claire,Paid,10,472,5474,2025-12-02,2025-06-01
+TXN-00991,Cebu,Snacks,Credit Card,Regular,Sofia,Paid,17,885,13242,2025-08-19,2025-04-22
+TXN-00992,Davao,Beverages,Debit Card,Regular,Kevin,Paid,7,689,19139,2025-08-27,2025-09-24
+TXN-00993,Batangas,Snacks,GCash,Member,John,Paid,15,654,12304,2025-09-10,2025-04-02
+TXN-00994,Cebu,Beverages,Debit Card,Regular,Mark,Paid,1,861,7494,2025-02-18,2025-06-27
+TXN-00995,Baguio,Beverages,Debit Card,Regular,Mark,Pending,11,182,17188,2025-10-30,2025-08-20
+TXN-00996,Cebu,Frozen Goods,Cash,Regular,John,Paid,17,104,925,2025-03-13,2025-01-30
+TXN-00997,Manila,Dairy,Debit Card,Member,Sofia,Paid,5,559,9296,2025-09-20,2025-10-29
+TXN-00998,Manila,Meat,Debit Card,Regular,Kevin,Paid,7,719,11752,2025-11-18,2025-07-15
+TXN-00999,Batangas,Snacks,GCash,Regular,Claire,Paid,19,590,16860,2025-08-10,2025-11-04
+TXN-01000,Davao,Beverages,GCash,Regular,John,Pending,15,459,1072,2025-03-18,2025-08-28
+TXN-01001,Batangas,Snacks,Cash,Member,Anna,Paid,3,260,11368,2025-03-03,2025-12-24
+TXN-01002,Batangas,Dairy,Debit Card,Member,Sofia,Paid,15,715,543,2025-06-06,2025-09-25
+TXN-01003,Batangas,Meat,Cash,Regular,Mark,Paid,5,342,854,2025-10-21,2025-08-03
+TXN-01004,Batangas,Dairy,Debit Card,Member,John,Paid,12,783,16123,2025-05-05,2025-03-24
+TXN-01005,Baguio,Meat,Credit Card,Regular,Mark,Paid,5,164,10463,2025-08-17,2025-05-09
+TXN-01006,Baguio,Vegetables,Credit Card,Member,Sofia,Paid,3,998,10997,2025-12-06,2025-09-20
+TXN-01007,Cebu,Meat,Cash,Member,Mark,Paid,9,719,5496,2025-06-10,2025-03-09
+TXN-01008,Manila,Frozen Goods,Cash,Regular,John,Paid,9,308,3565,2025-01-29,2025-03-04
+TXN-01009,Batangas,Dairy,Cash,Member,Sofia,Paid,7,812,2811,2025-04-24,2025-05-14
+TXN-01010,Cebu,Beverages,GCash,Member,Anna,Paid,2,171,18891,2025-03-20,2025-05-18
+TXN-01011,Manila,Vegetables,GCash,Member,John,Pending,16,348,5847,2025-01-23,2025-01-29
+TXN-01012,Davao,Frozen Goods,GCash,Regular,Claire,Paid,9,824,18207,2025-04-16,2025-07-31
+TXN-01013,Baguio,Snacks,Cash,Member,Kevin,Paid,13,430,2019,2025-05-11,2025-07-25
+TXN-01014,Manila,Dairy,Debit Card,Member,John,Paid,19,610,17402,2025-12-23,2025-09-11
+TXN-01015,Davao,Beverages,Credit Card,Regular,Sofia,Paid,17,938,13573,2025-06-22,2025-02-08
+TXN-01016,Manila,Meat,Cash,Member,Kevin,Paid,6,890,17065,2025-09-21,2025-02-13
+TXN-01017,Baguio,Beverages,GCash,Member,John,Pending,4,550,14335,2025-12-08,2025-04-28
+TXN-01018,Baguio,Snacks,GCash,Member,Anna,Paid,1,346,15810,2025-10-12,2025-07-10
+TXN-01019,Cebu,Vegetables,Cash,Member,Anna,Refunded,18,411,14534,2025-01-02,2025-02-16
+TXN-01020,Batangas,Vegetables,Cash,Member,Claire,Paid,19,638,13578,2025-08-21,2025-06-16
+TXN-01021,Manila,Dairy,GCash,Regular,Mark,Paid,9,512,3981,2025-09-08,2025-11-02
+TXN-01022,Manila,Vegetables,Debit Card,Regular,Kevin,Pending,13,487,2099,2025-11-17,2025-07-23
+TXN-01023,Davao,Dairy,GCash,Member,Sofia,Paid,8,176,14949,2025-04-18,2025-08-22
+TXN-01024,Baguio,Dairy,GCash,Member,Sofia,Pending,13,246,11003,2025-10-03,2025-09-03
+TXN-01025,Manila,Dairy,Cash,Member,Mark,Paid,15,270,16884,2025-06-29,2025-07-29
+TXN-01026,Baguio,Meat,Debit Card,Regular,Anna,Pending,11,140,14800,2025-08-01,2025-09-06
+TXN-01027,Manila,Frozen Goods,GCash,Regular,Anna,Paid,12,460,5545,2025-10-20,2025-10-23
+TXN-01028,Cebu,Dairy,GCash,Member,John,Paid,14,57,2728,2025-03-13,2025-11-24
+TXN-01029,Batangas,Dairy,Credit Card,Member,Claire,Paid,4,593,18140,2025-10-10,2025-06-08
+TXN-01030,Manila,Frozen Goods,Cash,Regular,Kevin,Paid,1,517,17104,2025-06-24,2025-01-02
+TXN-01031,Baguio,Beverages,Credit Card,Member,Claire,Paid,4,369,346,2025-05-03,2025-08-06
+TXN-01032,Cebu,Dairy,Credit Card,Regular,Claire,Paid,19,443,5312,2025-08-15,2025-09-07
+TXN-01033,Manila,Meat,GCash,Regular,John,Paid,9,318,3439,2025-10-28,2025-03-11
+TXN-01034,Davao,Vegetables,Cash,Member,Claire,Paid,10,240,19494,2025-03-24,2025-01-31
+TXN-01035,Batangas,Vegetables,Debit Card,Regular,Mark,Paid,4,910,2468,2025-09-10,2025-04-26
+TXN-01036,Manila,Snacks,GCash,Member,John,Paid,9,724,12286,2025-05-26,2025-01-09
+TXN-01037,Cebu,Snacks,Debit Card,Member,Mark,Paid,13,110,1939,2025-04-30,2026-01-05
+TXN-01038,Davao,Vegetables,Debit Card,Member,John,Paid,12,487,19387,2025-03-06,2025-10-03
+TXN-01039,Cebu,Vegetables,Cash,Member,Claire,Paid,11,313,6305,2025-10-08,2025-11-12
+TXN-01040,Cebu,Meat,Credit Card,Member,Mark,Paid,12,846,4495,2025-10-10,2025-12-02
+TXN-01041,Davao,Frozen Goods,Cash,Member,Mark,Paid,18,144,15390,2025-04-16,2025-02-06
+TXN-01042,Cebu,Snacks,Debit Card,Regular,Mark,Pending,12,602,3791,2025-10-27,2025-11-08
+TXN-01043,Davao,Frozen Goods,GCash,Regular,John,Refunded,16,975,7570,2025-04-17,2025-02-14
+TXN-01044,Manila,Meat,Debit Card,Regular,Sofia,Paid,5,519,3941,2025-02-05,2025-06-05
+TXN-01045,Davao,Vegetables,GCash,Regular,Claire,Paid,12,710,4448,2025-05-27,2025-03-19
+TXN-01046,Davao,Dairy,GCash,Member,Mark,Paid,11,765,17876,2025-09-19,2025-03-20
+TXN-01047,Batangas,Frozen Goods,Cash,Regular,Kevin,Paid,9,828,6160,2025-06-08,2025-04-12
+TXN-01048,Davao,Vegetables,Debit Card,Regular,Sofia,Paid,18,563,15625,2025-09-22,2025-01-31
+TXN-01049,Davao,Vegetables,Credit Card,Regular,Kevin,Paid,3,739,4400,2025-07-21,2025-02-09
+TXN-01050,Manila,Beverages,Debit Card,Member,Claire,Paid,17,986,3438,2025-06-04,2025-08-28
+TXN-01051,Batangas,Frozen Goods,Debit Card,Regular,Claire,Paid,14,243,5587,2025-01-13,2025-01-14
+TXN-01052,Baguio,Dairy,Credit Card,Member,Mark,Paid,1,531,3614,2025-10-24,2025-05-03
+TXN-01053,Manila,Frozen Goods,Cash,Regular,Mark,Refunded,17,948,17243,2025-11-18,2025-05-25
+TXN-01054,Manila,Vegetables,Debit Card,Member,John,Paid,8,385,11380,2025-03-26,2025-06-22
+TXN-01055,Baguio,Dairy,Debit Card,Member,Sofia,Refunded,5,484,10407,2025-10-07,2026-01-04
+TXN-01056,Davao,Meat,GCash,Regular,Sofia,Pending,5,245,10015,2025-09-02,2025-09-05
+TXN-01057,Cebu,Beverages,Debit Card,Member,Mark,Paid,9,904,11258,2025-10-27,2025-09-05
+TXN-01058,Batangas,Vegetables,Credit Card,Member,Claire,Paid,3,298,8721,2025-12-28,2025-02-15
+TXN-01059,Cebu,Snacks,GCash,Regular,Mark,Paid,19,547,10647,2025-12-20,2025-09-11
+TXN-01060,Baguio,Snacks,Cash,Regular,Claire,Pending,9,261,13585,2025-11-12,2026-01-11
+TXN-01061,Manila,Beverages,GCash,Regular,Claire,Pending,18,714,2559,2025-01-09,2025-10-19
+TXN-01062,Manila,Meat,Credit Card,Member,Mark,Paid,16,719,5373,2025-09-04,2025-07-27
+TXN-01063,Batangas,Vegetables,Credit Card,Member,Anna,Paid,1,515,18202,2025-11-08,2025-01-08
+TXN-01064,Manila,Frozen Goods,GCash,Member,Sofia,Paid,2,923,9557,2025-10-05,2025-08-31
+TXN-01065,Manila,Beverages,Cash,Regular,Kevin,Paid,14,700,5523,2025-08-26,2025-04-21
+TXN-01066,Batangas,Meat,GCash,Member,Claire,Paid,14,270,17792,2025-07-22,2025-04-25
+TXN-01067,Batangas,Frozen Goods,Cash,Member,Claire,Pending,1,322,17534,2025-09-04,2025-11-04
+TXN-01068,Baguio,Snacks,GCash,Member,Anna,Paid,16,203,5579,2025-08-23,2025-10-30
+TXN-01069,Manila,Snacks,Credit Card,Member,Kevin,Paid,15,298,15519,2025-03-22,2025-10-04
+TXN-01070,Manila,Frozen Goods,Debit Card,Member,John,Paid,15,328,2349,2025-12-22,2025-04-07
+TXN-01071,Baguio,Beverages,Debit Card,Member,Anna,Paid,12,489,2909,2025-01-13,2025-10-22
+TXN-01072,Davao,Snacks,Cash,Member,Kevin,Paid,16,997,3021,2025-11-23,2025-07-09
+TXN-01073,Davao,Vegetables,Cash,Regular,Anna,Paid,14,865,4776,2025-01-16,2025-12-27
+TXN-01074,Davao,Dairy,Cash,Regular,Claire,Pending,15,325,2517,2025-02-14,2025-10-16
+TXN-01075,Baguio,Frozen Goods,Credit Card,Regular,Sofia,Pending,15,563,17016,2025-11-17,2025-06-04
+TXN-01076,Manila,Frozen Goods,GCash,Member,Anna,Paid,19,137,13563,2025-05-19,2025-02-28
+TXN-01077,Baguio,Snacks,Credit Card,Member,John,Refunded,8,848,8267,2025-11-22,2025-12-05
+TXN-01078,Baguio,Beverages,Debit Card,Regular,Mark,Paid,2,972,1569,2025-05-28,2025-02-20
+TXN-01079,Davao,Vegetables,Cash,Member,Kevin,Paid,2,691,7392,2025-12-21,2025-07-27
+TXN-01080,Cebu,Beverages,GCash,Regular,Anna,Paid,10,554,7031,2025-08-24,2025-02-22
+TXN-01081,Manila,Meat,Debit Card,Member,Anna,Paid,3,639,19908,2025-07-10,2025-12-09
+TXN-01082,Davao,Meat,Debit Card,Member,John,Pending,17,821,1191,2025-04-11,2026-01-07
+TXN-01083,Cebu,Dairy,Debit Card,Regular,Sofia,Paid,8,290,16463,2025-04-15,2025-05-31
+TXN-01084,Cebu,Snacks,Credit Card,Regular,Anna,Paid,4,702,360,2025-09-07,2025-02-23
+TXN-01085,Batangas,Snacks,Cash,Regular,Anna,Paid,14,789,10556,2025-04-04,2025-08-02
+TXN-01086,Manila,Snacks,Debit Card,Regular,Sofia,Paid,10,724,13535,2025-08-08,2025-03-08
+TXN-01087,Cebu,Dairy,Cash,Regular,John,Paid,1,285,9477,2025-10-25,2025-08-21
+TXN-01088,Davao,Meat,Credit Card,Member,Kevin,Paid,4,177,15913,2025-12-05,2026-01-09
+TXN-01089,Batangas,Beverages,Debit Card,Member,Kevin,Paid,1,552,4401,2025-05-13,2025-10-27
+TXN-01090,Manila,Dairy,Credit Card,Member,Anna,Paid,17,249,7307,2025-12-27,2025-12-05
+TXN-01091,Baguio,Dairy,Credit Card,Regular,Sofia,Refunded,17,951,16576,2025-06-04,2025-06-01
+TXN-01092,Davao,Beverages,Cash,Regular,Anna,Paid,7,592,8656,2025-01-28,2025-07-25
+TXN-01093,Cebu,Snacks,Debit Card,Regular,Mark,Paid,15,551,13895,2025-10-09,2025-11-17
+TXN-01094,Cebu,Vegetables,Credit Card,Regular,Kevin,Paid,13,699,6225,2025-04-26,2025-09-13
+TXN-01095,Davao,Beverages,Debit Card,Regular,Claire,Paid,2,541,2024,2025-11-01,2025-05-18
+TXN-01096,Cebu,Meat,Cash,Regular,Mark,Paid,19,70,19579,2025-08-22,2026-01-05
+TXN-01097,Batangas,Frozen Goods,Credit Card,Member,Anna,Paid,13,283,6783,2025-01-01,2025-05-16
+TXN-01098,Manila,Frozen Goods,Cash,Member,John,Pending,11,763,19022,2025-12-14,2025-02-24
+TXN-01099,Batangas,Dairy,Debit Card,Member,Kevin,Paid,15,840,18760,2025-08-28,2025-03-07
+TXN-01100,Cebu,Frozen Goods,Debit Card,Member,Claire,Refunded,10,692,13431,2025-02-27,2025-01-03
+TXN-01101,Baguio,Vegetables,Cash,Member,Mark,Pending,9,465,10045,2025-12-01,2025-05-13
+TXN-01102,Manila,Snacks,GCash,Regular,Kevin,Paid,9,197,17394,2025-07-02,2025-12-01
+TXN-01103,Manila,Meat,Credit Card,Regular,Sofia,Paid,1,78,406,2025-12-03,2025-02-02
+TXN-01104,Davao,Vegetables,Debit Card,Regular,John,Paid,17,410,4331,2025-01-26,2025-12-23
+TXN-01105,Davao,Meat,Debit Card,Regular,Mark,Pending,12,357,6128,2025-03-18,2025-12-27
+TXN-01106,Baguio,Meat,Credit Card,Regular,Sofia,Pending,10,932,12307,2025-08-05,2025-09-01
+TXN-01107,Manila,Snacks,Cash,Regular,Anna,Paid,5,991,6758,2025-11-24,2025-07-12
+TXN-01108,Baguio,Dairy,Cash,Member,Sofia,Paid,18,211,6436,2025-11-21,2025-05-23
+TXN-01109,Davao,Frozen Goods,Cash,Regular,Mark,Paid,15,918,13996,2025-09-19,2025-05-29
+TXN-01110,Davao,Snacks,GCash,Regular,Mark,Pending,6,901,9730,2025-01-23,2025-03-31
+TXN-01111,Manila,Vegetables,GCash,Regular,Anna,Pending,7,110,17356,2025-09-01,2025-02-19
+TXN-01112,Batangas,Dairy,Debit Card,Regular,Sofia,Paid,17,174,1241,2025-06-07,2025-05-17
+TXN-01113,Cebu,Vegetables,Cash,Member,Sofia,Paid,6,505,17149,2025-07-25,2025-07-11
+TXN-01114,Davao,Dairy,Credit Card,Member,Anna,Paid,8,120,8500,2025-11-06,2025-05-30
+TXN-01115,Davao,Vegetables,Debit Card,Regular,Sofia,Paid,12,887,1051,2025-03-28,2025-03-29
+TXN-01116,Batangas,Snacks,Credit Card,Member,Kevin,Refunded,14,956,9349,2025-09-24,2025-01-09
+TXN-01117,Batangas,Dairy,Debit Card,Member,Anna,Paid,12,925,13036,2025-05-14,2025-08-12
+TXN-01118,Baguio,Dairy,GCash,Regular,John,Paid,10,515,14555,2025-09-24,2025-12-24
+TXN-01119,Baguio,Meat,Debit Card,Regular,Mark,Paid,15,292,4822,2025-11-29,2025-01-17
+TXN-01120,Cebu,Meat,GCash,Regular,John,Pending,7,539,12912,2025-09-25,2025-10-24
+TXN-01121,Cebu,Beverages,Debit Card,Regular,Kevin,Paid,9,810,4108,2025-02-22,2025-04-17
+TXN-01122,Manila,Vegetables,Cash,Regular,Kevin,Paid,10,270,10160,2025-04-09,2025-10-11
+TXN-01123,Baguio,Meat,Credit Card,Member,Claire,Paid,10,522,13156,2025-09-04,2025-04-15
+TXN-01124,Davao,Beverages,Cash,Regular,Claire,Pending,16,582,6755,2025-02-05,2025-12-28
+TXN-01125,Baguio,Meat,Debit Card,Regular,Claire,Refunded,7,543,17255,2025-01-28,2025-05-27
+TXN-01126,Davao,Vegetables,Debit Card,Regular,Anna,Paid,5,948,13127,2025-08-08,2025-02-05
+TXN-01127,Batangas,Dairy,Debit Card,Member,Sofia,Paid,3,131,4130,2025-04-12,2025-04-24
+TXN-01128,Baguio,Frozen Goods,GCash,Regular,Kevin,Paid,18,905,621,2025-09-20,2025-11-05
+TXN-01129,Batangas,Vegetables,Credit Card,Regular,John,Paid,11,928,19839,2025-09-28,2025-02-23
+TXN-01130,Cebu,Snacks,Credit Card,Regular,John,Paid,15,571,1500,2025-08-12,2025-12-14
+TXN-01131,Cebu,Meat,Debit Card,Member,John,Pending,5,972,12030,2025-05-19,2025-03-23
+TXN-01132,Manila,Meat,Debit Card,Regular,John,Paid,12,61,3823,2025-10-07,2025-04-15
+TXN-01133,Baguio,Dairy,GCash,Regular,Claire,Refunded,4,312,6679,2025-10-13,2025-11-19
+TXN-01134,Batangas,Snacks,Cash,Regular,John,Paid,15,706,19731,2025-09-07,2026-01-05
+TXN-01135,Davao,Dairy,Cash,Member,Sofia,Paid,9,498,18342,2025-11-18,2025-08-31
+TXN-01136,Cebu,Snacks,Credit Card,Regular,Claire,Paid,7,241,4881,2025-11-13,2025-02-01
+TXN-01137,Cebu,Frozen Goods,GCash,Regular,John,Paid,10,811,12973,2025-03-19,2025-11-14
+TXN-01138,Davao,Meat,Debit Card,Regular,Anna,Paid,13,163,18882,2025-10-24,2025-07-12
+TXN-01139,Batangas,Meat,Credit Card,Member,Mark,Paid,8,75,16626,2025-12-04,2025-12-24
+TXN-01140,Batangas,Frozen Goods,GCash,Regular,Mark,Paid,12,832,11143,2025-11-03,2025-12-28
+TXN-01141,Baguio,Beverages,Cash,Regular,Mark,Paid,19,548,19953,2025-12-17,2025-08-22
+TXN-01142,Baguio,Dairy,GCash,Regular,Claire,Paid,1,557,16475,2025-01-13,2025-04-09
+TXN-01143,Manila,Frozen Goods,Cash,Member,John,Pending,16,594,17201,2025-12-12,2025-02-04
+TXN-01144,Cebu,Dairy,GCash,Member,Kevin,Paid,17,111,742,2025-03-23,2025-09-01
+TXN-01145,Baguio,Vegetables,Credit Card,Regular,Kevin,Refunded,18,278,19032,2025-01-09,2025-03-01
+TXN-01146,Batangas,Meat,Cash,Member,Kevin,Paid,11,864,11985,2025-08-01,2025-09-17
+TXN-01147,Davao,Dairy,Credit Card,Member,Claire,Paid,18,656,7649,2025-02-17,2025-01-18
+TXN-01148,Batangas,Snacks,Credit Card,Member,Sofia,Paid,7,84,13497,2025-02-18,2025-03-20
+TXN-01149,Cebu,Dairy,Cash,Regular,Anna,Refunded,18,754,15174,2025-11-05,2025-07-26
+TXN-01150,Batangas,Vegetables,Cash,Regular,Anna,Paid,8,505,13871,2025-02-09,2025-10-30
+TXN-01151,Manila,Meat,Debit Card,Member,Mark,Paid,6,637,1049,2025-12-29,2025-06-16
+TXN-01152,Cebu,Frozen Goods,Debit Card,Member,Mark,Paid,7,940,17005,2025-10-07,2025-10-19
+TXN-01153,Davao,Vegetables,Debit Card,Member,Kevin,Paid,10,551,14832,2025-08-14,2025-04-23
+TXN-01154,Manila,Meat,Credit Card,Regular,Kevin,Paid,11,810,16838,2025-04-18,2025-11-14
+TXN-01155,Cebu,Dairy,Credit Card,Regular,Mark,Paid,13,644,17966,2025-09-02,2025-12-20
+TXN-01156,Davao,Beverages,Debit Card,Member,John,Paid,9,74,9939,2025-09-12,2025-05-26
+TXN-01157,Manila,Beverages,Credit Card,Member,Sofia,Refunded,7,618,12923,2025-02-02,2025-06-06
+TXN-01158,Manila,Snacks,Credit Card,Member,Sofia,Paid,9,81,18699,2025-01-23,2025-06-28
+TXN-01159,Cebu,Meat,Cash,Member,Sofia,Paid,13,880,19021,2025-11-29,2025-12-13
+TXN-01160,Baguio,Beverages,Cash,Regular,Sofia,Paid,3,61,14790,2025-02-23,2025-05-17
+TXN-01161,Manila,Frozen Goods,Credit Card,Member,Mark,Paid,3,368,6439,2025-11-05,2025-11-12
+TXN-01162,Manila,Meat,Debit Card,Regular,Anna,Paid,1,894,11056,2025-02-18,2025-01-19
+TXN-01163,Davao,Frozen Goods,GCash,Member,Mark,Paid,2,653,3865,2025-03-19,2025-12-18
+TXN-01164,Batangas,Frozen Goods,Debit Card,Member,Sofia,Pending,3,50,2927,2025-12-02,2025-06-05
+TXN-01165,Cebu,Beverages,GCash,Member,Mark,Refunded,15,484,2158,2025-12-24,2025-09-30
+TXN-01166,Cebu,Meat,Debit Card,Member,Sofia,Refunded,6,887,11619,2025-05-02,2025-09-24
+TXN-01167,Baguio,Dairy,Cash,Member,Claire,Paid,13,185,830,2025-12-25,2025-12-27
+TXN-01168,Baguio,Vegetables,Credit Card,Regular,Kevin,Paid,1,245,1932,2025-03-31,2025-11-29
+TXN-01169,Cebu,Beverages,Credit Card,Member,Anna,Paid,19,182,8700,2025-12-12,2025-01-17
+TXN-01170,Baguio,Beverages,Cash,Member,Claire,Paid,1,135,15718,2025-07-12,2025-01-13
+TXN-01171,Davao,Dairy,GCash,Member,John,Paid,2,525,7270,2025-09-01,2025-03-17
+TXN-01172,Cebu,Meat,GCash,Regular,Mark,Paid,15,856,4279,2025-05-29,2025-08-01
+TXN-01173,Baguio,Meat,GCash,Regular,John,Paid,14,840,6399,2025-05-26,2025-06-29
+TXN-01174,Cebu,Frozen Goods,Cash,Regular,Mark,Paid,19,373,7930,2025-11-12,2025-05-10
+TXN-01175,Batangas,Dairy,GCash,Regular,Kevin,Paid,11,229,11539,2025-05-21,2025-10-11
+TXN-01176,Manila,Dairy,Cash,Member,Claire,Paid,15,565,4902,2025-10-13,2025-07-15
+TXN-01177,Cebu,Meat,Debit Card,Member,Kevin,Paid,6,687,6715,2025-12-05,2025-09-26
+TXN-01178,Manila,Frozen Goods,Debit Card,Member,Sofia,Paid,9,224,6862,2025-04-21,2025-01-31
+TXN-01179,Baguio,Beverages,Cash,Regular,Kevin,Paid,5,812,5643,2025-04-18,2025-01-10
+TXN-01180,Manila,Snacks,Credit Card,Member,Kevin,Paid,2,70,4983,2025-10-08,2025-11-06
+TXN-01181,Cebu,Vegetables,Debit Card,Member,Sofia,Refunded,6,154,15839,2025-02-19,2025-11-07
+TXN-01182,Batangas,Beverages,GCash,Regular,Mark,Paid,18,627,766,2025-01-14,2025-06-15
+TXN-01183,Baguio,Meat,Cash,Regular,Sofia,Paid,19,492,376,2025-05-14,2025-07-13
+TXN-01184,Cebu,Vegetables,GCash,Regular,Claire,Paid,9,824,14163,2025-03-17,2025-11-02
+TXN-01185,Baguio,Snacks,GCash,Member,Kevin,Paid,6,98,981,2025-03-25,2025-09-18
+TXN-01186,Davao,Snacks,Credit Card,Member,Sofia,Refunded,14,577,2160,2025-12-09,2025-07-12
+TXN-01187,Manila,Frozen Goods,GCash,Regular,Kevin,Paid,13,194,14777,2025-06-07,2025-03-21
+TXN-01188,Davao,Vegetables,Credit Card,Member,Claire,Paid,11,389,18566,2025-10-13,2025-06-29
+TXN-01189,Cebu,Frozen Goods,Debit Card,Regular,John,Refunded,12,811,6802,2025-11-10,2025-04-02
+TXN-01190,Batangas,Beverages,Cash,Regular,Claire,Paid,19,904,9529,2025-04-04,2025-08-04
+TXN-01191,Baguio,Dairy,GCash,Member,Anna,Paid,19,403,15953,2025-10-24,2025-03-21
+TXN-01192,Manila,Dairy,Cash,Regular,Anna,Paid,19,124,258,2025-04-04,2025-04-14
+TXN-01193,Baguio,Dairy,GCash,Regular,Anna,Paid,13,851,16096,2025-02-26,2025-04-22
+TXN-01194,Cebu,Vegetables,Cash,Regular,Kevin,Paid,14,978,5329,2025-06-13,2025-11-11
+TXN-01195,Baguio,Dairy,GCash,Member,Mark,Paid,18,843,8056,2025-11-16,2025-09-05
+TXN-01196,Manila,Beverages,GCash,Regular,Mark,Pending,12,627,12666,2025-04-08,2025-08-23
+TXN-01197,Cebu,Frozen Goods,GCash,Regular,Mark,Paid,4,686,2626,2025-01-16,2025-03-24
+TXN-01198,Baguio,Vegetables,GCash,Regular,Kevin,Paid,10,368,7903,2025-12-10,2025-05-13
+TXN-01199,Batangas,Frozen Goods,GCash,Regular,Claire,Paid,17,136,6674,2025-03-19,2025-08-24
+TXN-01200,Cebu,Vegetables,GCash,Regular,Mark,Pending,4,602,8833,2025-12-12,2025-10-06
+TXN-01201,Cebu,Frozen Goods,GCash,Regular,John,Refunded,12,747,17622,2025-03-13,2025-12-02
+TXN-01202,Batangas,Snacks,GCash,Regular,Anna,Paid,13,915,7357,2025-09-27,2025-04-10
+TXN-01203,Davao,Frozen Goods,GCash,Member,Claire,Paid,4,941,3383,2025-10-14,2025-02-08
+TXN-01204,Manila,Dairy,Cash,Member,Anna,Paid,10,896,16009,2025-03-07,2025-06-11
+TXN-01205,Davao,Snacks,Credit Card,Regular,Mark,Paid,3,827,11902,2025-03-09,2025-04-28
+TXN-01206,Baguio,Frozen Goods,GCash,Member,Claire,Paid,15,832,7996,2025-07-12,2025-08-30
+TXN-01207,Batangas,Vegetables,Credit Card,Member,Sofia,Paid,2,91,18903,2025-02-24,2025-01-27
+TXN-01208,Davao,Vegetables,GCash,Regular,John,Paid,17,142,13626,2025-06-17,2025-05-17
+TXN-01209,Cebu,Vegetables,GCash,Member,Mark,Pending,6,746,18240,2025-01-25,2025-02-20
+TXN-01210,Baguio,Meat,Cash,Regular,Mark,Paid,8,776,11378,2025-05-11,2025-10-22
+TXN-01211,Baguio,Beverages,Debit Card,Regular,John,Pending,3,556,13342,2025-11-21,2025-10-26
+TXN-01212,Davao,Vegetables,Debit Card,Regular,John,Paid,18,578,18790,2025-04-12,2025-10-21
+TXN-01213,Davao,Snacks,Cash,Regular,Sofia,Paid,1,314,2670,2025-10-09,2025-06-04
+TXN-01214,Batangas,Vegetables,Credit Card,Regular,Mark,Paid,16,675,424,2025-10-23,2025-08-09
+TXN-01215,Manila,Meat,Debit Card,Member,Kevin,Paid,7,341,9821,2025-10-21,2025-05-21
+TXN-01216,Davao,Dairy,Cash,Regular,Mark,Paid,3,513,5745,2025-09-20,2025-02-19
+TXN-01217,Davao,Snacks,Cash,Member,Anna,Paid,4,853,18429,2025-04-30,2025-05-23
+TXN-01218,Cebu,Meat,Debit Card,Regular,Claire,Paid,9,609,14504,2025-08-19,2025-02-16
+TXN-01219,Baguio,Dairy,Credit Card,Regular,Claire,Paid,5,868,4586,2025-10-18,2025-06-13
+TXN-01220,Manila,Snacks,Cash,Regular,Anna,Paid,19,146,2530,2025-06-10,2025-10-13
+TXN-01221,Cebu,Frozen Goods,GCash,Member,Claire,Paid,15,936,19994,2025-06-10,2025-09-26
+TXN-01222,Batangas,Beverages,Credit Card,Regular,John,Paid,8,144,17329,2025-03-19,2025-04-27
+TXN-01223,Batangas,Beverages,Credit Card,Regular,Claire,Paid,6,375,13256,2025-02-07,2025-03-24
+TXN-01224,Davao,Meat,Debit Card,Regular,Claire,Pending,18,123,667,2025-01-28,2025-02-14
+TXN-01225,Davao,Dairy,Debit Card,Regular,Anna,Paid,19,385,2279,2025-04-10,2025-07-14
+TXN-01226,Batangas,Beverages,GCash,Member,Sofia,Paid,15,117,2119,2025-10-21,2025-09-16
+TXN-01227,Davao,Dairy,Cash,Regular,Claire,Paid,7,807,16019,2025-05-04,2025-10-01
+TXN-01228,Manila,Dairy,Debit Card,Member,Kevin,Paid,10,967,19803,2025-04-02,2025-10-02
+TXN-01229,Davao,Meat,Debit Card,Regular,Claire,Pending,6,126,18804,2025-09-12,2025-10-06
+TXN-01230,Baguio,Meat,Credit Card,Member,Sofia,Paid,14,257,18130,2025-04-07,2025-03-25
+TXN-01231,Davao,Meat,Debit Card,Member,Anna,Paid,17,933,4009,2025-01-06,2025-02-28
+TXN-01232,Cebu,Beverages,Debit Card,Regular,Sofia,Paid,9,815,8115,2025-06-18,2025-02-23
+TXN-01233,Manila,Meat,Debit Card,Regular,Anna,Paid,19,270,3520,2025-09-28,2025-01-02
+TXN-01234,Cebu,Beverages,Debit Card,Member,John,Pending,5,311,14985,2025-04-18,2025-08-05
+TXN-01235,Cebu,Meat,Credit Card,Regular,Anna,Paid,7,459,16840,2025-10-26,2025-11-14
+TXN-01236,Baguio,Vegetables,GCash,Regular,John,Paid,19,380,7585,2025-02-16,2025-08-17
+TXN-01237,Manila,Dairy,GCash,Regular,John,Paid,7,393,19565,2025-04-09,2025-09-12
+TXN-01238,Manila,Meat,Cash,Member,Anna,Paid,2,820,18764,2025-01-14,2025-06-09
+TXN-01239,Manila,Snacks,Debit Card,Regular,Kevin,Paid,16,869,4231,2025-07-13,2025-10-15
+TXN-01240,Manila,Dairy,Credit Card,Regular,Mark,Paid,13,123,10752,2025-06-06,2025-03-08
+TXN-01241,Manila,Dairy,Cash,Regular,Anna,Paid,8,686,14479,2025-06-03,2025-11-06
+TXN-01242,Baguio,Meat,Cash,Member,Claire,Refunded,6,749,15003,2025-04-25,2025-04-06
+TXN-01243,Davao,Frozen Goods,GCash,Regular,Kevin,Paid,6,303,16013,2025-09-15,2025-09-11
+TXN-01244,Cebu,Meat,Credit Card,Member,Kevin,Paid,9,882,19271,2025-05-25,2025-05-31
+TXN-01245,Manila,Dairy,Credit Card,Regular,Claire,Paid,4,869,9570,2025-10-18,2025-01-24
+TXN-01246,Davao,Snacks,Credit Card,Member,Mark,Pending,11,796,16949,2025-01-10,2025-09-02
+TXN-01247,Davao,Dairy,GCash,Regular,Kevin,Paid,5,811,11640,2025-08-02,2025-08-04
+TXN-01248,Cebu,Snacks,GCash,Regular,John,Paid,17,381,17971,2025-08-21,2025-05-12
+TXN-01249,Baguio,Beverages,GCash,Member,Mark,Paid,7,447,4697,2025-06-20,2025-12-10
+TXN-01250,Batangas,Vegetables,GCash,Member,Claire,Paid,15,394,4636,2025-01-21,2025-05-29
+TXN-01251,Batangas,Dairy,GCash,Member,Mark,Paid,15,633,16809,2025-01-15,2025-04-20
+TXN-01252,Davao,Meat,Debit Card,Regular,Anna,Paid,14,796,10057,2025-05-06,2025-02-10
+TXN-01253,Cebu,Beverages,Debit Card,Regular,Mark,Paid,13,885,4262,2025-12-07,2025-05-02
+TXN-01254,Batangas,Vegetables,Credit Card,Regular,John,Paid,11,717,403,2025-12-07,2025-10-23
+TXN-01255,Davao,Meat,Cash,Regular,Anna,Paid,13,504,5167,2025-08-01,2025-05-01
+TXN-01256,Baguio,Frozen Goods,Credit Card,Member,Sofia,Refunded,9,955,5124,2025-07-07,2025-01-19
+TXN-01257,Batangas,Meat,Cash,Regular,Claire,Pending,10,164,7815,2025-06-21,2025-06-19
+TXN-01258,Davao,Snacks,GCash,Regular,Claire,Paid,4,362,11326,2025-09-04,2025-07-18
+TXN-01259,Davao,Snacks,Cash,Regular,Mark,Paid,17,277,2731,2025-01-05,2025-05-24
+TXN-01260,Manila,Frozen Goods,Credit Card,Regular,Kevin,Paid,14,883,13512,2025-08-19,2025-02-07
+TXN-01261,Baguio,Beverages,Credit Card,Regular,Anna,Paid,18,907,15137,2025-07-20,2025-07-06
+TXN-01262,Manila,Vegetables,Cash,Regular,Sofia,Refunded,11,294,11747,2025-05-29,2025-09-19
+TXN-01263,Cebu,Meat,Debit Card,Regular,Anna,Paid,16,867,12669,2025-03-13,2025-08-20
+TXN-01264,Manila,Snacks,GCash,Member,Claire,Paid,1,575,2469,2025-08-14,2025-09-12
+TXN-01265,Manila,Beverages,GCash,Regular,Anna,Paid,7,577,11759,2025-03-15,2025-11-26
+TXN-01266,Batangas,Frozen Goods,Credit Card,Regular,Sofia,Paid,10,999,628,2025-11-03,2025-10-25
+TXN-01267,Davao,Dairy,Debit Card,Regular,Kevin,Paid,9,476,10602,2025-06-18,2025-01-11
+TXN-01268,Baguio,Snacks,Cash,Regular,Mark,Paid,3,91,4775,2025-09-06,2025-11-21
+TXN-01269,Manila,Frozen Goods,GCash,Member,John,Paid,14,514,18147,2025-10-07,2025-08-19
+TXN-01270,Baguio,Meat,Debit Card,Member,Anna,Paid,15,671,19848,2025-06-01,2025-01-25
+TXN-01271,Manila,Vegetables,GCash,Member,John,Paid,2,327,2441,2025-08-12,2025-03-20
+TXN-01272,Cebu,Snacks,Debit Card,Member,Claire,Refunded,14,885,14019,2025-08-13,2025-07-13
+TXN-01273,Manila,Snacks,Debit Card,Member,Mark,Paid,16,68,14830,2025-02-07,2025-04-20
+TXN-01274,Batangas,Meat,Credit Card,Member,Mark,Pending,7,115,15356,2025-02-13,2025-10-08
+TXN-01275,Davao,Dairy,GCash,Regular,Anna,Paid,4,216,5005,2025-07-04,2025-09-21
+TXN-01276,Cebu,Beverages,Cash,Member,Kevin,Paid,18,634,15639,2025-08-29,2025-11-26
+TXN-01277,Manila,Vegetables,Credit Card,Member,Mark,Paid,5,452,15355,2025-11-27,2025-12-30
+TXN-01278,Baguio,Snacks,Credit Card,Regular,Anna,Refunded,6,961,8984,2025-12-17,2025-12-22
+TXN-01279,Cebu,Vegetables,Cash,Member,Anna,Pending,7,871,9243,2025-07-29,2026-01-14
+TXN-01280,Cebu,Snacks,Credit Card,Regular,John,Paid,15,458,6050,2025-01-23,2025-09-26
+TXN-01281,Manila,Vegetables,Debit Card,Regular,Mark,Pending,1,161,1460,2025-05-04,2025-12-08
+TXN-01282,Cebu,Frozen Goods,Debit Card,Member,Anna,Refunded,4,323,5227,2025-03-27,2025-09-17
+TXN-01283,Baguio,Snacks,GCash,Regular,John,Paid,1,456,14352,2025-02-12,2025-12-02
+TXN-01284,Cebu,Vegetables,GCash,Member,Sofia,Paid,11,422,8830,2025-02-09,2025-03-27
+TXN-01285,Baguio,Beverages,Cash,Member,John,Refunded,18,646,4025,2025-10-30,2025-01-11
+TXN-01286,Manila,Frozen Goods,GCash,Regular,John,Refunded,14,700,8563,2025-06-18,2025-10-17
+TXN-01287,Davao,Frozen Goods,Debit Card,Regular,Anna,Paid,11,88,17512,2025-06-24,2025-10-30
+TXN-01288,Cebu,Beverages,Cash,Member,Claire,Pending,10,154,1342,2025-01-20,2025-03-01
+TXN-01289,Davao,Vegetables,Cash,Regular,Claire,Paid,17,373,8884,2025-04-19,2025-11-05
+TXN-01290,Baguio,Meat,GCash,Regular,Kevin,Paid,4,842,9897,2025-07-12,2025-09-20
+TXN-01291,Cebu,Beverages,Debit Card,Member,Claire,Paid,15,463,6506,2025-09-01,2025-10-13
+TXN-01292,Batangas,Vegetables,Cash,Member,John,Paid,16,478,19861,2025-11-20,2025-04-30
+TXN-01293,Davao,Beverages,Debit Card,Regular,Kevin,Paid,13,684,14065,2025-10-07,2025-06-18
+TXN-01294,Cebu,Beverages,Debit Card,Member,Anna,Paid,9,779,13833,2025-08-16,2025-12-20
+TXN-01295,Davao,Snacks,Debit Card,Member,Mark,Pending,11,938,17924,2025-02-05,2025-07-09
+TXN-01296,Cebu,Vegetables,GCash,Member,John,Paid,11,110,3726,2025-02-14,2025-09-09
+TXN-01297,Manila,Meat,Credit Card,Member,John,Paid,6,661,10174,2025-01-28,2025-11-21
+TXN-01298,Davao,Snacks,Credit Card,Member,Kevin,Paid,1,356,16668,2025-06-03,2025-08-18
+TXN-01299,Batangas,Beverages,Cash,Member,Anna,Paid,6,403,8131,2025-01-23,2025-07-10
+TXN-01300,Batangas,Dairy,Debit Card,Member,Sofia,Pending,13,442,3288,2025-07-26,2025-11-13
+TXN-01301,Baguio,Beverages,GCash,Regular,John,Paid,5,253,3045,2025-04-01,2025-05-05
+TXN-01302,Cebu,Beverages,Debit Card,Member,Sofia,Refunded,15,307,6865,2025-12-25,2025-03-26
+TXN-01303,Davao,Vegetables,Debit Card,Regular,Sofia,Paid,18,535,18958,2025-02-07,2025-10-25
+TXN-01304,Baguio,Vegetables,GCash,Regular,Claire,Paid,14,566,10907,2025-08-16,2025-08-04
+TXN-01305,Davao,Snacks,Credit Card,Regular,Anna,Paid,15,495,10304,2025-07-21,2025-08-26
+TXN-01306,Cebu,Meat,Debit Card,Member,Sofia,Paid,5,758,9452,2025-12-16,2025-04-24
+TXN-01307,Batangas,Snacks,Debit Card,Member,Anna,Paid,4,229,4699,2025-11-05,2025-08-06
+TXN-01308,Manila,Frozen Goods,Credit Card,Regular,Claire,Paid,2,391,4413,2025-09-11,2025-11-18
+TXN-01309,Batangas,Beverages,GCash,Member,Anna,Paid,7,182,2318,2025-02-07,2025-09-04
+TXN-01310,Baguio,Dairy,Cash,Regular,John,Paid,10,492,13886,2025-08-09,2025-12-02
+TXN-01311,Manila,Beverages,Credit Card,Member,Sofia,Paid,16,885,17636,2025-07-06,2025-11-16
+TXN-01312,Baguio,Beverages,Cash,Member,Anna,Paid,10,302,156,2025-02-12,2026-01-10
+TXN-01313,Cebu,Snacks,Cash,Regular,Mark,Paid,18,314,12633,2025-12-25,2025-02-07
+TXN-01314,Manila,Dairy,Credit Card,Regular,Anna,Paid,17,142,243,2025-04-24,2025-03-06
+TXN-01315,Baguio,Dairy,Debit Card,Regular,Sofia,Refunded,13,711,7318,2025-09-17,2025-08-08
+TXN-01316,Cebu,Dairy,Cash,Member,Claire,Paid,1,460,8659,2025-01-05,2025-12-09
+TXN-01317,Batangas,Snacks,Cash,Regular,Claire,Paid,1,187,715,2025-03-09,2025-02-04
+TXN-01318,Cebu,Beverages,GCash,Member,Sofia,Pending,15,257,8162,2025-08-16,2025-02-09
+TXN-01319,Davao,Snacks,Debit Card,Member,John,Paid,1,686,11620,2025-05-03,2025-03-09
+TXN-01320,Cebu,Vegetables,Cash,Member,John,Paid,6,795,6077,2025-06-22,2025-07-29
+TXN-01321,Cebu,Vegetables,GCash,Regular,Claire,Paid,13,622,11519,2025-12-02,2025-11-15
+TXN-01322,Davao,Snacks,Debit Card,Regular,Claire,Paid,1,356,9880,2025-06-02,2025-12-11
+TXN-01323,Baguio,Dairy,Credit Card,Regular,Sofia,Refunded,5,315,10781,2025-09-24,2025-06-02
+TXN-01324,Baguio,Beverages,Credit Card,Member,John,Refunded,9,695,7084,2025-06-06,2026-01-01
+TXN-01325,Cebu,Snacks,GCash,Member,Claire,Pending,17,367,5071,2025-06-11,2025-07-19
+TXN-01326,Davao,Snacks,Credit Card,Regular,John,Paid,16,162,1044,2025-08-02,2025-03-31
+TXN-01327,Davao,Snacks,Cash,Member,Claire,Paid,8,950,9214,2025-01-26,2025-09-06
+TXN-01328,Batangas,Frozen Goods,Debit Card,Member,Anna,Paid,17,427,7178,2025-10-19,2025-11-20
+TXN-01329,Baguio,Vegetables,Cash,Regular,Mark,Paid,15,503,18230,2025-07-08,2025-03-21
+TXN-01330,Manila,Dairy,Cash,Regular,Kevin,Paid,1,240,12412,2025-05-02,2025-10-13
+TXN-01331,Baguio,Meat,Credit Card,Regular,Anna,Paid,12,940,5883,2025-08-18,2025-11-27
+TXN-01332,Baguio,Dairy,Cash,Member,Kevin,Paid,5,489,9851,2025-02-28,2025-02-02
+TXN-01333,Batangas,Meat,Credit Card,Member,Claire,Paid,6,236,7007,2025-04-06,2025-03-29
+TXN-01334,Manila,Frozen Goods,Debit Card,Member,Mark,Refunded,1,880,19410,2025-09-19,2025-02-09
+TXN-01335,Batangas,Snacks,Debit Card,Member,Mark,Refunded,1,416,17573,2025-12-20,2025-04-12
+TXN-01336,Manila,Frozen Goods,Cash,Member,Claire,Paid,10,138,3057,2025-11-08,2025-09-02
+TXN-01337,Cebu,Frozen Goods,GCash,Regular,Claire,Paid,10,236,19096,2025-05-16,2025-08-21
+TXN-01338,Manila,Beverages,Credit Card,Member,John,Paid,3,868,6147,2025-12-16,2025-03-10
+TXN-01339,Batangas,Vegetables,Credit Card,Member,Claire,Refunded,17,995,6349,2025-10-10,2025-07-12
+TXN-01340,Baguio,Meat,Cash,Member,Sofia,Paid,19,181,16447,2025-04-30,2025-01-29
+TXN-01341,Manila,Snacks,Credit Card,Regular,Claire,Paid,11,921,3859,2025-01-25,2025-09-28
+TXN-01342,Manila,Meat,Credit Card,Regular,Sofia,Paid,18,684,4363,2025-12-08,2025-08-15
+TXN-01343,Davao,Dairy,GCash,Regular,Claire,Paid,2,609,10381,2025-05-26,2025-03-19
+TXN-01344,Baguio,Meat,GCash,Member,John,Paid,9,849,2002,2025-01-12,2025-08-12
+TXN-01345,Cebu,Dairy,Cash,Regular,Sofia,Paid,17,425,2667,2025-03-28,2026-01-08
+TXN-01346,Batangas,Vegetables,GCash,Regular,Anna,Paid,14,740,10290,2025-04-19,2025-06-17
+TXN-01347,Cebu,Dairy,Cash,Regular,Sofia,Paid,4,741,8175,2025-12-11,2025-10-12
+TXN-01348,Baguio,Meat,Debit Card,Member,John,Paid,17,148,3094,2025-09-23,2025-07-12
+TXN-01349,Manila,Meat,Cash,Regular,Kevin,Paid,17,891,5329,2025-08-10,2025-03-31
+TXN-01350,Manila,Dairy,Debit Card,Member,Sofia,Refunded,12,83,2110,2025-03-15,2025-02-02
+TXN-01351,Baguio,Frozen Goods,Cash,Member,Claire,Paid,18,981,7477,2025-11-29,2025-05-18
+TXN-01352,Manila,Vegetables,Credit Card,Regular,Claire,Refunded,3,631,13136,2025-11-06,2025-06-06
+TXN-01353,Manila,Beverages,GCash,Member,Kevin,Paid,11,220,17314,2025-04-12,2025-09-08
+TXN-01354,Manila,Snacks,Debit Card,Regular,John,Paid,18,415,148,2025-05-17,2025-04-06
+TXN-01355,Batangas,Meat,Cash,Member,Mark,Paid,4,833,4310,2025-07-10,2025-01-18
+TXN-01356,Batangas,Snacks,GCash,Regular,Claire,Paid,17,108,17662,2025-05-22,2025-04-28
+TXN-01357,Davao,Beverages,Cash,Regular,Anna,Paid,18,230,14938,2025-12-23,2025-11-30
+TXN-01358,Cebu,Snacks,GCash,Regular,John,Paid,5,68,16138,2025-03-14,2025-11-08
+TXN-01359,Baguio,Beverages,GCash,Member,Sofia,Paid,14,275,7978,2025-11-24,2025-01-11
+TXN-01360,Baguio,Dairy,Cash,Regular,Sofia,Paid,10,522,16554,2025-06-16,2025-03-22
+TXN-01361,Baguio,Frozen Goods,Debit Card,Member,Anna,Refunded,15,144,15447,2025-06-17,2025-05-15
+TXN-01362,Davao,Meat,Debit Card,Regular,Claire,Pending,1,930,7979,2025-02-23,2025-07-23
+TXN-01363,Batangas,Beverages,Credit Card,Member,John,Paid,16,346,18261,2025-09-16,2025-04-27
+TXN-01364,Davao,Snacks,GCash,Member,Anna,Pending,11,642,13354,2025-04-21,2025-08-09
+TXN-01365,Baguio,Meat,Credit Card,Regular,Claire,Paid,6,224,7480,2025-08-20,2025-09-11
+TXN-01366,Cebu,Frozen Goods,Credit Card,Regular,John,Paid,16,271,2328,2025-06-10,2025-06-19
+TXN-01367,Manila,Dairy,Cash,Regular,Sofia,Refunded,2,664,9914,2025-12-18,2025-12-02
+TXN-01368,Batangas,Meat,Cash,Regular,John,Paid,1,103,8988,2025-11-23,2025-11-13
+TXN-01369,Batangas,Beverages,Cash,Regular,Kevin,Paid,9,744,6491,2025-01-19,2025-07-25
+TXN-01370,Davao,Frozen Goods,GCash,Member,Mark,Paid,12,912,9529,2025-10-17,2025-10-26
+TXN-01371,Batangas,Snacks,Cash,Regular,John,Refunded,17,452,18890,2025-02-19,2026-01-08
+TXN-01372,Baguio,Frozen Goods,Cash,Regular,Mark,Refunded,15,367,737,2025-06-24,2025-09-06
+TXN-01373,Baguio,Frozen Goods,GCash,Member,John,Paid,19,916,17433,2025-10-29,2026-01-01
+TXN-01374,Davao,Vegetables,GCash,Regular,Mark,Paid,10,398,10196,2025-07-03,2025-03-13
+TXN-01375,Baguio,Frozen Goods,Debit Card,Regular,Kevin,Paid,12,492,3687,2025-07-04,2025-06-06
+TXN-01376,Cebu,Frozen Goods,Cash,Member,Sofia,Paid,14,882,1211,2025-12-05,2025-04-13
+TXN-01377,Davao,Meat,Cash,Regular,Claire,Paid,9,629,8467,2025-11-03,2025-01-14
+TXN-01378,Cebu,Snacks,Cash,Regular,Mark,Paid,13,589,822,2025-11-06,2025-09-29
+TXN-01379,Manila,Meat,Debit Card,Regular,Kevin,Paid,3,835,4966,2025-12-12,2025-10-20
+TXN-01380,Cebu,Meat,Cash,Member,Mark,Paid,14,331,10239,2025-03-22,2025-08-09
+TXN-01381,Manila,Beverages,Debit Card,Regular,Sofia,Paid,10,409,17186,2025-06-05,2025-01-16
+TXN-01382,Manila,Meat,Credit Card,Member,Mark,Paid,16,964,2228,2025-10-02,2025-08-27
+TXN-01383,Cebu,Vegetables,Debit Card,Regular,Kevin,Pending,7,872,9218,2025-10-10,2025-04-28
+TXN-01384,Davao,Vegetables,Credit Card,Member,Kevin,Paid,4,680,2617,2025-09-06,2025-11-28
+TXN-01385,Baguio,Beverages,Cash,Regular,Anna,Paid,11,941,17633,2025-05-27,2025-02-26
+TXN-01386,Baguio,Dairy,Credit Card,Member,Sofia,Paid,16,695,14328,2025-01-07,2025-12-18
+TXN-01387,Manila,Snacks,Debit Card,Member,Anna,Paid,4,690,14279,2025-06-06,2025-05-13
+TXN-01388,Manila,Snacks,GCash,Member,Sofia,Paid,17,57,18362,2025-06-20,2025-08-15
+TXN-01389,Davao,Meat,Credit Card,Member,Mark,Paid,13,612,9775,2025-03-10,2025-11-05
+TXN-01390,Batangas,Meat,Credit Card,Member,Kevin,Paid,11,540,409,2025-04-04,2025-08-11
+TXN-01391,Cebu,Dairy,Cash,Member,Anna,Paid,3,390,4052,2025-12-29,2025-06-23
+TXN-01392,Manila,Meat,Debit Card,Regular,Mark,Paid,9,521,19533,2025-07-05,2025-12-07
+TXN-01393,Baguio,Snacks,Credit Card,Regular,Kevin,Paid,6,842,13971,2025-06-19,2025-10-13
+TXN-01394,Davao,Frozen Goods,Credit Card,Member,Sofia,Pending,11,736,9792,2025-07-23,2025-11-06
+TXN-01395,Cebu,Vegetables,Credit Card,Member,Kevin,Paid,16,744,115,2025-02-11,2025-06-07
+TXN-01396,Davao,Frozen Goods,Credit Card,Member,Mark,Paid,19,753,17089,2025-01-13,2025-06-01
+TXN-01397,Cebu,Frozen Goods,GCash,Member,Anna,Paid,5,298,16105,2025-06-03,2025-07-05
+TXN-01398,Cebu,Snacks,Debit Card,Regular,Anna,Paid,14,284,14378,2025-10-01,2025-06-28
+TXN-01399,Manila,Frozen Goods,Cash,Member,Kevin,Paid,17,132,14917,2025-10-25,2025-01-22
+TXN-01400,Davao,Dairy,Cash,Regular,Mark,Paid,3,142,9859,2025-02-20,2025-04-23
+TXN-01401,Davao,Beverages,GCash,Regular,John,Paid,4,934,15764,2025-07-31,2025-06-21
+TXN-01402,Baguio,Meat,Debit Card,Member,Sofia,Paid,16,443,6512,2025-05-24,2025-05-19
+TXN-01403,Baguio,Beverages,Credit Card,Member,Sofia,Paid,16,873,10296,2025-12-23,2025-08-22
+TXN-01404,Manila,Vegetables,GCash,Regular,Mark,Paid,4,317,8607,2025-01-03,2025-11-29
+TXN-01405,Manila,Meat,Debit Card,Regular,John,Paid,19,466,4920,2025-09-11,2025-01-31
+TXN-01406,Batangas,Frozen Goods,Credit Card,Member,Anna,Paid,17,681,7935,2025-12-01,2025-11-04
+TXN-01407,Baguio,Vegetables,GCash,Member,Claire,Paid,13,632,1949,2025-09-13,2025-06-11
+TXN-01408,Cebu,Meat,Debit Card,Member,Claire,Paid,1,578,13687,2025-04-08,2025-03-20
+TXN-01409,Davao,Dairy,Cash,Regular,Mark,Paid,12,302,2053,2025-06-22,2025-10-06
+TXN-01410,Manila,Dairy,Cash,Regular,John,Refunded,4,171,19253,2025-05-30,2025-11-17
+TXN-01411,Davao,Dairy,Debit Card,Member,John,Paid,11,941,12831,2025-10-06,2025-01-22
+TXN-01412,Davao,Dairy,Cash,Regular,Sofia,Refunded,5,59,19530,2025-02-28,2025-12-30
+TXN-01413,Batangas,Frozen Goods,Debit Card,Regular,Anna,Paid,2,848,6940,2025-04-23,2026-01-08
+TXN-01414,Baguio,Beverages,Credit Card,Member,Kevin,Paid,17,365,5166,2025-11-20,2025-05-24
+TXN-01415,Manila,Meat,Debit Card,Member,John,Paid,8,887,2515,2025-08-31,2025-02-06
+TXN-01416,Davao,Frozen Goods,Credit Card,Regular,Kevin,Pending,6,322,2489,2025-11-06,2025-10-31
+TXN-01417,Manila,Dairy,GCash,Regular,Claire,Paid,9,355,16311,2025-02-26,2025-08-03
+TXN-01418,Cebu,Beverages,Debit Card,Member,Kevin,Paid,13,854,863,2025-03-01,2025-02-02
+TXN-01419,Batangas,Vegetables,GCash,Member,Anna,Paid,11,259,17299,2025-11-25,2025-07-06
+TXN-01420,Cebu,Vegetables,Cash,Member,Anna,Paid,16,779,6355,2025-08-04,2025-06-24
+TXN-01421,Manila,Vegetables,Credit Card,Member,Kevin,Paid,16,802,17361,2025-08-21,2025-02-24
+TXN-01422,Manila,Dairy,Debit Card,Member,Mark,Pending,2,935,7273,2025-02-24,2025-06-11
+TXN-01423,Baguio,Vegetables,GCash,Regular,John,Pending,10,513,10618,2025-07-27,2025-09-08
+TXN-01424,Davao,Snacks,Credit Card,Regular,Mark,Paid,12,761,10352,2025-03-04,2025-09-09
+TXN-01425,Davao,Meat,Credit Card,Regular,Kevin,Pending,8,777,12547,2025-07-03,2025-10-07
+TXN-01426,Cebu,Meat,Cash,Regular,John,Paid,11,766,15189,2025-11-07,2025-06-21
+TXN-01427,Batangas,Dairy,Cash,Member,Sofia,Paid,10,974,9495,2025-10-08,2025-07-03
+TXN-01428,Davao,Snacks,Credit Card,Member,Mark,Paid,13,465,12167,2025-01-26,2025-01-03
+TXN-01429,Baguio,Frozen Goods,Credit Card,Member,Mark,Paid,17,265,19307,2025-06-26,2025-07-14
+TXN-01430,Cebu,Frozen Goods,Debit Card,Regular,Kevin,Pending,7,129,5387,2025-03-04,2025-06-16
+TXN-01431,Cebu,Vegetables,Credit Card,Regular,Claire,Paid,3,828,19769,2025-03-14,2025-09-05
+TXN-01432,Baguio,Beverages,Debit Card,Regular,Kevin,Paid,13,529,13561,2025-12-01,2025-09-02
+TXN-01433,Batangas,Frozen Goods,Credit Card,Member,Mark,Paid,19,951,13502,2025-06-16,2025-04-21
+TXN-01434,Baguio,Beverages,Cash,Regular,John,Paid,7,940,7533,2025-08-13,2025-11-20
+TXN-01435,Batangas,Meat,Debit Card,Member,Claire,Paid,9,596,11384,2025-03-06,2025-03-13
+TXN-01436,Baguio,Beverages,GCash,Member,Kevin,Pending,19,850,4926,2025-03-10,2025-06-14
+TXN-01437,Baguio,Meat,Cash,Member,Kevin,Refunded,13,67,3764,2025-01-09,2025-10-13
+TXN-01438,Manila,Snacks,Debit Card,Member,Mark,Paid,8,214,10628,2025-08-24,2026-01-11
+TXN-01439,Cebu,Snacks,Debit Card,Member,Mark,Paid,18,574,597,2025-07-17,2025-04-24
+TXN-01440,Baguio,Dairy,GCash,Member,Sofia,Paid,2,251,7741,2025-06-22,2025-08-17
+TXN-01441,Baguio,Dairy,Debit Card,Regular,Kevin,Paid,18,790,4743,2025-10-09,2025-10-29
+TXN-01442,Davao,Vegetables,Credit Card,Member,Mark,Paid,18,395,5156,2025-01-28,2025-01-17
+TXN-01443,Cebu,Frozen Goods,GCash,Member,Anna,Paid,11,415,231,2025-10-23,2025-02-01
+TXN-01444,Davao,Vegetables,Cash,Regular,Claire,Paid,1,497,5543,2025-05-14,2025-06-12
+TXN-01445,Cebu,Meat,Cash,Member,Anna,Paid,14,562,17341,2025-01-27,2025-11-03
+TXN-01446,Davao,Vegetables,Credit Card,Regular,Claire,Paid,16,368,13543,2025-02-07,2025-07-13
+TXN-01447,Baguio,Beverages,Cash,Regular,Kevin,Paid,11,266,8812,2025-07-15,2025-07-30
+TXN-01448,Baguio,Meat,Debit Card,Regular,Sofia,Paid,1,83,8321,2025-07-22,2026-01-14
+TXN-01449,Manila,Dairy,Debit Card,Member,Mark,Paid,7,920,15760,2025-03-26,2025-08-21
+TXN-01450,Davao,Snacks,Credit Card,Member,Mark,Pending,16,315,6247,2025-11-16,2025-07-04
+TXN-01451,Batangas,Dairy,Cash,Regular,Mark,Paid,14,689,11688,2025-01-30,2025-01-16
+TXN-01452,Manila,Frozen Goods,Cash,Member,Kevin,Refunded,15,773,4704,2025-04-09,2025-11-02
+TXN-01453,Davao,Meat,Credit Card,Member,Claire,Paid,14,824,9552,2025-07-09,2025-07-29
+TXN-01454,Davao,Meat,GCash,Regular,Mark,Paid,11,873,18042,2025-01-12,2025-06-22
+TXN-01455,Manila,Beverages,Cash,Regular,Anna,Paid,16,129,16499,2025-04-01,2025-09-24
+TXN-01456,Baguio,Frozen Goods,GCash,Member,Mark,Refunded,19,726,3705,2025-01-30,2025-01-21
+TXN-01457,Davao,Snacks,Cash,Regular,Kevin,Paid,17,462,13384,2025-08-01,2025-03-12
+TXN-01458,Baguio,Meat,Cash,Regular,Sofia,Paid,6,301,1707,2025-02-07,2025-01-09
+TXN-01459,Manila,Meat,Cash,Regular,Anna,Paid,11,61,11809,2025-12-07,2025-02-04
+TXN-01460,Baguio,Beverages,Cash,Member,Mark,Paid,17,450,2116,2025-03-01,2025-08-13
+TXN-01461,Cebu,Vegetables,Debit Card,Member,Mark,Paid,9,865,3674,2025-10-21,2025-06-29
+TXN-01462,Batangas,Snacks,GCash,Member,John,Pending,18,773,13641,2025-12-26,2025-09-04
+TXN-01463,Davao,Dairy,GCash,Regular,Claire,Paid,17,331,7374,2025-05-23,2025-09-18
+TXN-01464,Batangas,Frozen Goods,Cash,Member,Anna,Paid,12,161,10035,2025-06-29,2025-04-19
+TXN-01465,Baguio,Meat,Cash,Regular,John,Paid,5,772,15848,2025-10-12,2025-08-31
+TXN-01466,Davao,Meat,GCash,Member,Sofia,Paid,11,427,6506,2025-04-22,2025-01-25
+TXN-01467,Baguio,Dairy,Debit Card,Member,Claire,Paid,4,800,11926,2025-08-18,2025-08-05
+TXN-01468,Cebu,Snacks,Credit Card,Regular,Anna,Paid,4,317,17572,2025-01-21,2025-02-25
+TXN-01469,Manila,Vegetables,Credit Card,Member,Mark,Paid,3,966,1461,2025-05-25,2025-01-27
+TXN-01470,Davao,Meat,GCash,Regular,Anna,Paid,17,347,4573,2025-05-26,2025-10-09
+TXN-01471,Cebu,Snacks,Cash,Member,Mark,Paid,7,366,7419,2025-11-12,2025-10-20
+TXN-01472,Cebu,Dairy,Cash,Member,Claire,Refunded,4,619,8767,2025-06-15,2025-11-24
+TXN-01473,Davao,Beverages,Debit Card,Regular,Mark,Paid,13,558,9581,2025-05-20,2025-07-06
+TXN-01474,Baguio,Vegetables,Credit Card,Regular,Sofia,Paid,12,999,8620,2025-07-22,2025-01-13
+TXN-01475,Cebu,Frozen Goods,Debit Card,Regular,Kevin,Paid,1,595,17670,2025-09-01,2025-05-10
+TXN-01476,Batangas,Meat,Credit Card,Member,Mark,Paid,19,824,19898,2025-04-23,2026-01-08
+TXN-01477,Cebu,Snacks,GCash,Member,Sofia,Paid,18,414,3636,2025-07-20,2025-07-28
+TXN-01478,Baguio,Beverages,Credit Card,Member,Kevin,Paid,11,596,1873,2025-11-10,2025-05-14
+TXN-01479,Baguio,Frozen Goods,Debit Card,Regular,Claire,Paid,3,320,10355,2025-09-16,2025-12-06
+TXN-01480,Batangas,Snacks,Debit Card,Regular,Claire,Pending,17,523,2658,2025-09-12,2025-07-16
+TXN-01481,Cebu,Snacks,Debit Card,Regular,Anna,Paid,12,788,5179,2025-01-23,2025-09-20
+TXN-01482,Baguio,Frozen Goods,GCash,Member,Sofia,Paid,10,586,14441,2025-09-03,2025-10-10
+TXN-01483,Davao,Beverages,Credit Card,Member,Sofia,Paid,8,283,19775,2025-12-05,2026-01-05
+TXN-01484,Manila,Dairy,Credit Card,Regular,John,Paid,15,108,10081,2025-11-07,2025-04-14
+TXN-01485,Manila,Beverages,Debit Card,Member,John,Paid,5,300,3624,2025-11-14,2025-05-01
+TXN-01486,Manila,Vegetables,Credit Card,Regular,Kevin,Refunded,4,896,19988,2025-03-28,2025-07-03
+TXN-01487,Cebu,Meat,Cash,Member,Kevin,Paid,19,135,9098,2025-08-07,2025-01-10
+TXN-01488,Batangas,Frozen Goods,Cash,Member,John,Paid,4,812,13797,2025-12-22,2025-02-15
+TXN-01489,Baguio,Dairy,Cash,Regular,Kevin,Paid,15,439,19150,2025-01-27,2025-09-02
+TXN-01490,Davao,Frozen Goods,Credit Card,Member,Mark,Paid,17,229,13706,2025-10-17,2025-09-28
+TXN-01491,Davao,Frozen Goods,GCash,Member,John,Paid,12,768,13529,2025-10-16,2025-04-23
+TXN-01492,Cebu,Beverages,GCash,Regular,Sofia,Paid,3,905,16139,2025-12-14,2025-02-25
+TXN-01493,Manila,Meat,GCash,Regular,Mark,Paid,10,198,7240,2025-08-11,2025-01-16
+TXN-01494,Cebu,Vegetables,GCash,Member,Kevin,Paid,15,632,8885,2025-12-18,2025-02-07
+TXN-01495,Batangas,Snacks,Cash,Regular,Claire,Paid,10,170,15001,2025-06-27,2025-06-28
+TXN-01496,Batangas,Snacks,Cash,Member,Anna,Pending,18,814,3380,2025-05-28,2025-05-08
+TXN-01497,Baguio,Frozen Goods,Debit Card,Regular,John,Paid,1,654,2312,2025-08-15,2025-04-28
+TXN-01498,Baguio,Meat,Credit Card,Member,Claire,Refunded,3,305,15313,2025-12-17,2025-12-07
+TXN-01499,Batangas,Dairy,Credit Card,Member,Kevin,Paid,12,815,8178,2025-07-05,2025-03-14
+TXN-01500,Batangas,Beverages,GCash,Regular,Sofia,Paid,1,913,16036,2025-10-21,2025-12-19
